@@ -1,0 +1,37 @@
+gene	lineage_group	role	references	comment
+POU5F1				still ~1,150 at LPM day 2 (residual), gone by day 4
+DPPA4				only ~10x down after differentiation (600-1,150 in all day 2 / day 4 groups): weak hPSC marker here
+ZFP42				residual at day 2 (~900-1,100), slowly lost
+L1TD1				residual at day 2 (~700-800)
+UTF1		Pluripotency-associated transcriptional coactivator of ES cells (and extra-embryonic cells); off on differentiation	R17	clean hPSC marker: 218 in hPSC, ~0 elsewhere
+CFC1		EGF-CFC Nodal co-receptor (Cryptic) of early / lateral plate mesoderm; left-right patterning	R18	LPM day 2 only (222); lowered by RA (55)
+EOMES		T-box factor of primitive streak / early mesoderm, upstream of MESP1 in cardiac mesoderm; transient	R19; R4	transient: 84 at LPM day 2, off by day 4
+HAND1				also high in CV (7,895) and pSp-LPM (4,247): marks all LPM derivatives here, not LPM only
+FOXF1				as high in CV and pSp-LPM as in LPM (splanchnic LPM marker)
+ISL1				highest at LPM day 2 (808); lower in CV (282)
+MYL7				expressed at LPM day 2 (250) but only ~5 in CV: not a day-4 CV marker here
+TBX20				barely expressed (<= 15 in every group)
+SOX17		HMG-box factor of arterial / hemogenic endothelium (in cardiovascular mesoderm derivatives); also a definitive-endoderm marker	R20; R21	marks the endothelial cells in CV (399) and pSp-LPM (667), together with PECAM1 / CDH5; ~0 in LPM and LBM
+ACTC1				very high in CV (24,304), 4,337 in pSp-LPM
+MEF2C				highest in pSp-LPM (1,799), then CV (882)
+HOXA5				RA-induced in all lineages: pSp-LPM 744, LPM+RA 715, CV 342
+HOXA4				RA-induced, highest in pSp-LPM (114)
+HOXB6				highest at LPM day 2 (2,181); lower in pSp-LPM than in CV
+BARX1				not expressed in pSp-LPM (3); highest in hPSC (62)
+WT1				pSp-LPM only, but low (57)
+THBD		Thrombomodulin; endothelial and mesothelial (coelomic lining) surface marker	R22	strongest pSp-LPM-specific gene in this list: 2,397 vs 133 in CV
+TCF21				RA-induced: pSp-LPM 470, LPM+RA 312
+PRRX1				LBM-specific (2,322); lowered by RA (562)
+MSX1				high already in LPM day 2 (4,130) and present in CV / pSp-LPM (~1,000-1,300): not LBM-specific
+MSX2				high already in LPM day 2 (2,153): not LBM-specific
+PRRX2				higher in CV / pSp-LPM (~450-490) than in LBM (96): not an LBM marker here
+TWIST1				LBM-specific, raised by RA (567 -> 2,229)
+HAND2				highest in CV (2,899) and pSp-LPM (1,900); 830 in LBM
+ALX4	LBM	Aristaless-like homeobox factor of anterior limb-bud mesenchyme	R23; R24	LBM-specific (335); lost with RA (23)
+RSPO2	LBM	R-spondin Wnt agonist needed for limb outgrowth (AER maintenance) and lung development	R25; R26	LBM-specific (318); lost with RA (1)
+TBX5	Forelimb / proximal limb	T-box factor of forelimb identity, needed for forelimb bud formation (also heart)	R9; R28; R6	low (<= 98); raised by RA in LBM (4 -> 87)
+SHOX2	Forelimb / proximal limb	Homeobox factor of proximal limb (stylopod) mesenchyme	R8; R27
+MEIS1	Forelimb / proximal limb	Proximal limb identity factor, induced by RA and opposed by distal FGF	R10; R31; R12	RA-induced in all lineages (LBM 73 -> 816)
+MEIS2	Forelimb / proximal limb	Proximal limb identity factor, induced by RA and opposed by distal FGF	R10; R31; R12	RA-induced in all lineages (LBM 761 -> 4,736)
+TBX4	Hindlimb	T-box factor of hindlimb identity, needed for hindlimb bud outgrowth	R9; R29
+PITX1	Hindlimb	Homeobox factor that specifies hindlimb identity (upstream of TBX4)	R9; R30	high in LBM (3,359) although TBX4 is off; RA lowers it ~9x (369)

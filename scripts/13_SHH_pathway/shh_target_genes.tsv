@@ -1,0 +1,8 @@
+gene	in_score	not_in_score_because	role	references
+GLI1	TRUE		GLI activator; transcribed only when Hh signalling is on (most widely used Hh read-out)	S1; S2
+PTCH1	TRUE		Hh receptor; induced by Hh as negative feedback	S3; S4; S5
+PTCH2	TRUE		second Patched receptor; Hh-induced, co-expressed with SHH	S6
+HHIP	TRUE		Hh-binding inhibitor; induced by Hh as negative feedback	S7
+FOXF1	FALSE	LPM / splanchnic marker	forkhead TF; Hh target in splanchnic (gut / lung) mesoderm	S8; S9
+FOXL1	FALSE	gut-mesenchyme marker	forkhead TF; Hh target in gut mesenchyme	S9
+GREM1	FALSE	limb-specific relay; also a BMP inhibitor	BMP antagonist induced by SHH in the limb bud mesenchyme	S10

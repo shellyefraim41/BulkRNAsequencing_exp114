@@ -1,0 +1,48 @@
+gene	pathway	in_score	not_in_score_because	role	references
+AXIN2	Wnt	TRUE		direct beta-catenin/TCF target; negative feedback (scaffold of the destruction complex)	P1; P2; P5
+LEF1	Wnt	TRUE		direct beta-catenin/TCF target (Wnt-responsive promoter); TCF/LEF transcription factor	P3
+SP5	Wnt	TRUE		direct WNT target in human pluripotent stem cells; feedback repressor of WNT targets	P4
+NKD1	Wnt	TRUE		beta-catenin target (hnkd); feedback inhibitor (binds Dishevelled)	P5
+NOTUM	Wnt	TRUE		direct beta-catenin/TCF target; secreted Wnt deacylase (feedback inhibitor)	P6
+ZNRF3	Wnt	TRUE		Wnt target; E3 ligase removing Frizzled / LRP6 (feedback inhibitor)	P7
+RNF43	Wnt	TRUE		Wnt target; E3 ligase removing Frizzled / LRP6 (feedback inhibitor)	P8
+APCDD1	Wnt	TRUE		direct beta-catenin/TCF4 target; membrane Wnt inhibitor	P9
+DKK1	Wnt	TRUE		direct beta-catenin/TCF target; secreted LRP6 antagonist (feedback inhibitor)	P10
+LGR5	Wnt	TRUE		Wnt target gene; R-spondin receptor	P11
+TCF7	Wnt	TRUE		beta-catenin/TCF4 target (TCF1)	P12
+ID1	BMP	TRUE		direct BMP/SMAD1/5 target (BMP-responsive element in the promoter)	P13; P14
+ID2	BMP	TRUE		direct BMP target in embryonic stem cells	P13
+ID3	BMP	TRUE		direct BMP target in embryonic stem cells	P13
+ID4	BMP	TRUE		BMP-responsive elements predicted and tested in id1-4	P16
+SMAD6	BMP	TRUE		direct SMAD1/5 target; inhibitory SMAD (feedback)	P15
+SMAD7	BMP	TRUE		direct SMAD1 target (BMP-responsive enhancer); inhibitory SMAD (feedback)	P16; P17
+BAMBI	BMP	TRUE		BMP4 synexpression gene with BMP-responsive enhancer; pseudo-receptor (feedback)	P16; P18
+MSX1	BMP	FALSE	LBM marker	BMP4-induced homeobox gene; also an LBM / limb mesenchyme marker	P13
+MSX2	BMP	FALSE	LBM marker	direct BMP target (BMP-responsive promoter module); also an LBM / limb mesenchyme marker	P13; P19
+SPRY1	FGF	TRUE		induced by FGF signalling; feedback inhibitor of RTK/ERK	P20
+SPRY2	FGF	TRUE		induced by FGF signalling; feedback inhibitor of RTK/ERK	P20
+SPRY4	FGF	TRUE		induced by FGF signalling; feedback inhibitor of RTK/ERK	P20
+DUSP6	FGF	TRUE		FGF/ERK-induced ERK phosphatase (MKP3); negative feedback	P21; P22
+IL17RD	FGF	TRUE		SEF; FGF-induced feedback antagonist of Ras/MAPK	P23; P24
+ETV4	FGF	TRUE		PEA3; general target of FGF signalling; ETS factor mediating the FGF response	P25; P26; P27
+ETV5	FGF	TRUE		ERM; general target of FGF signalling; ETS factor mediating the FGF response	P25; P26; P27
+CYP26A1	RA	TRUE		RA-degrading enzyme; direct RAR target (RARE in promoter), induced by RA as negative feedback	P30; P31
+CYP26B1	RA	TRUE		RA-degrading enzyme; induced by RA	P31; P32
+RARB	RA	TRUE		RA receptor beta; classic direct target (RARE in promoter)	P29; P31
+DHRS3	RA	TRUE		retinaldehyde reductase (lowers RA synthesis); RA-inducible, negative feedback	P37; P31
+STRA6	RA	TRUE		retinol (vitamin A) uptake receptor; "stimulated by retinoic acid 6"	P36
+CRABP2	RA	TRUE		cellular RA-binding protein 2; direct target (DR1/DR2 RAREs)	P38; P31
+RBP1	RA	TRUE		cellular retinol-binding protein 1 (CRBP1); direct target (RARE in promoter)	P39; P31
+LRAT	RA	TRUE		retinol esterification enzyme; induced by RA	P47; P31
+NRIP1	RA	TRUE		RIP140 co-repressor; induced by RA (negative feedback)	P44
+TGM2	RA	TRUE		tissue transglutaminase; RA-inducible (retinoid response element)	P43; P31
+RARRES1	RA	TRUE		TIG1, "RA receptor responder 1"; RAR-responsive gene	P45
+GPRC5A	RA	TRUE		RAI3, RA-induced G-protein-coupled receptor	P46
+CYP26C1	RA	FALSE	RA induction less established	RA-degrading enzyme of the CYP26 family	P32
+HOXA1	RA	FALSE	axial (HOX) identity gene	most 3' HOXA gene; direct RA target (3' RARE enhancer)	P34; P31
+HOXB1	RA	FALSE	axial (HOX) identity gene	most 3' HOXB gene; direct RA target (3' RARE)	P35; P31
+HOXB4	RA	FALSE	axial (HOX) identity gene	anterior HOXB gene; RA-dependent enhancer	P40
+HOXD4	RA	FALSE	axial (HOX) identity gene	anterior HOXD gene; RARE upstream of the gene	P41
+CDX1	RA	FALSE	axial identity gene	caudal-type homeobox; RA-regulated (RARE in promoter)	P42
+MEIS1	RA	FALSE	limb / LBM marker	TALE homeobox; induced by RA in the proximal limb	P33; P32
+MEIS2	RA	FALSE	limb / LBM marker	TALE homeobox; induced by RA in the proximal limb	P33; P32

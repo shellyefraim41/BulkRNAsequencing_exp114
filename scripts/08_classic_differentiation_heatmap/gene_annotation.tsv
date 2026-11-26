@@ -1,0 +1,57 @@
+gene	alias	group	source_list	role	references
+SOX2	-	hPSC	User list	Core pluripotency transcription factor (with POU5F1/NANOG); also neural progenitors	R1; R2
+NANOG	-	hPSC	User list	Core pluripotency transcription factor; lost rapidly on mesoderm induction	R1; R2
+POU5F1	OCT4	hPSC	Suggested	Core pluripotency transcription factor; standard hPSC identity marker	R1; R2
+LIN28A	LIN28	hPSC	Suggested	RNA-binding protein of undifferentiated hPSCs (let-7 repressor)	R1; R2
+DPPA4	-	hPSC	Suggested	Developmental pluripotency-associated gene; hPSC ScoreCard pluripotency marker	R2
+ZFP42	REX1	hPSC	Suggested	Pluripotency-associated zinc finger; standard hESC characterization marker	R1
+CRIPTO	TDGF1	hPSC	Suggested	Nodal co-receptor highly expressed in hPSCs (TDGF1 renamed CRIPTO by HGNC)	R1
+L1TD1	-	hPSC	Suggested	Marker of undifferentiated hESCs, required for self-renewal	R14
+PRDM14	-	hPSC	Suggested	Transcriptional regulator required for hESC identity	R3
+HAND1	-	LPM	User list	bHLH factor of lateral plate / extraembryonic mesoderm; day-2 LPM marker in hPSC differentiation	R4; R5
+FOXF1	-	LPM	User list	Forkhead factor of lateral plate (splanchnic) mesoderm	R4; R5
+ISL1	-	LPM	User list	LIM-homeodomain factor of lateral/splanchnic mesoderm and second heart field progenitors	R5; R6
+BMP4	-	LPM	Suggested	BMP ligand expressed in and patterning lateral plate mesoderm	R4; R5
+KDR	VEGFR2; FLK1	LPM	Suggested	Lateral / cardiac mesoderm and hemato-endothelial progenitor surface marker	R4; R7
+PDGFRA	-	LPM	Suggested	Mesoderm surface marker (with KDR used to enrich cardiac mesoderm)	R4; R7
+GATA6	-	LPM	Suggested	GATA factor of lateral / cardiac mesoderm (also endoderm)	R5; R6
+OSR1	-	LPM	Suggested	Odd-skipped related factor of lateral plate and intermediate mesoderm	R5
+FOXF2	-	LPM	Suggested	Paralog of FOXF1 in splanchnic lateral plate / gut mesenchyme	R5
+NKX2-5	NKX2.5	Cardiac	User list	Cardiac homeobox factor; earliest specific cardiac progenitor marker	R6; R7
+GATA4	-	Cardiac	User list	Cardiac transcription factor of the core cardiac network	R6; R7
+TBX20	-	Cardiac	Suggested	T-box factor of the core cardiac transcription network	R6
+MEF2C	-	Cardiac	Suggested	MADS-box factor of the core cardiac network (second heart field)	R6
+MYL7	MLC2A	Cardiac	Suggested	Atrial / early cardiomyocyte myosin light chain	R7
+MYL4	MLC1A	Cardiac	Suggested	Atrial / embryonic myosin light chain; early cardiomyocyte gene	R7
+ACTC1	-	Cardiac	Suggested	Cardiac alpha-actin, early sarcomeric gene	R7
+MYH6	alpha-MHC	Cardiac	Suggested	Cardiac myosin heavy chain (alpha); cardiomyocyte marker	R7
+TNNT2	cTnT	Cardiac	Suggested	Cardiac troponin T; standard cardiomyocyte marker (expected low at day 4)	R7
+HOXA5	-	Gut Mesoderm	User list	Hox5 gene of foregut / lung splanchnic mesenchyme; induced by RA	R11; R15
+HOXA4	-	Gut Mesoderm	Suggested	Hox4 gene; RA-responsive posterior (foregut-level) splanchnic mesoderm	R12; R15
+HOXB4	-	Gut Mesoderm	Suggested	Hox4 gene; RA-responsive posterior splanchnic mesoderm	R12
+HOXB5	-	Gut Mesoderm	Suggested	Hox5 gene of foregut / lung mesenchyme	R15
+HOXB6	-	Gut Mesoderm	Suggested	Hox6 gene of posterior splanchnic mesoderm	R12; R15
+BARX1	-	Gut Mesoderm	Suggested	Stomach / foregut mesenchyme homeobox factor	R11; R16
+NKX3-2	BAPX1	Gut Mesoderm	Suggested	Gut (stomach / spleen) mesenchyme homeobox factor	R11
+WT1	-	Gut Mesoderm	Suggested	Septum transversum / mesothelial (splanchnic coelomic) marker	R5; R11
+TCF21	-	Gut Mesoderm	Suggested	bHLH factor of splanchnic / septum transversum mesenchyme and epicardium	R5; R11
+PRRX1	PRX1	LBM	User list	Paired-related homeobox; pan limb-bud mesenchyme marker	R8
+MSX1	-	LBM	User list	Homeobox factor of distal limb-bud mesenchyme	R8
+TBX5	-	LBM	User list	T-box factor of forelimb identity (also heart)	R6; R9
+TBX4	-	LBM	User list	T-box factor of hindlimb identity	R9
+PRRX2	PRX2	LBM	Suggested	PRRX1 paralog in limb-bud mesenchyme	R8
+MSX2	-	LBM	Suggested	Homeobox factor of distal limb-bud mesenchyme	R8
+TWIST1	-	LBM	Suggested	bHLH factor of limb-bud mesenchyme	R8
+SHOX2	-	LBM	Suggested	Homeobox factor of proximal limb (stylopod) mesenchyme	R8
+LHX2	-	LBM	Suggested	LIM-homeodomain factor of limb-bud mesenchyme (with LHX9)	R8
+MEIS1	-	LBM	Suggested	Proximal limb identity factor (RA-responsive)	R10; R12
+MEIS2	-	LBM	Suggested	Proximal limb identity factor (RA-responsive)	R10; R12
+HAND2	-	LBM	Suggested	Posterior limb-bud mesenchyme factor (also LPM and heart)	R8
+PITX1	-	LBM	Suggested	Hindlimb identity homeobox factor	R9
+CYP26A1	-	RA response	Suggested	RA-degrading enzyme; direct RA target (negative feedback)	R12; R13
+RARB	-	RA response	Suggested	Retinoic acid receptor beta; direct RA target	R12; R13
+DHRS3	-	RA response	Suggested	Retinaldehyde reductase; direct RA target (negative feedback)	R12
+STRA6	-	RA response	Suggested	Retinol uptake receptor ("stimulated by retinoic acid 6")	R12; R13
+CRABP2	-	RA response	Suggested	Cellular RA-binding protein 2; RA-induced	R13
+HOXA1	-	RA response	Suggested	Anterior Hox gene; direct RA target	R12; R13
+HOXB1	-	RA response	Suggested	Anterior Hox gene; direct RA target	R12; R13

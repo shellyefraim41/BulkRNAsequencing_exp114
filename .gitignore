@@ -1,0 +1,27 @@
+# Code, notes and small inputs only. Raw data (FASTQ / BAM), the genome reference and all generated outputs
+# (figures, Excel, .rds, logs) stay local: the scripts recreate the outputs from the count table.
+/*
+!/.gitignore
+!/README.md
+!/R_session_info.txt
+!/Classical differentiation genes.txt
+!/clean classic marker genes.xlsx
+!/scripts/
+!/00_raw_data/
+/00_raw_data/*
+!/00_raw_data/metadata/
+!/05_quantification/
+/05_quantification/*
+!/05_quantification/gene_counts_H78XMW.tsv
+!/08_classic_differentiation_heatmap/
+/08_classic_differentiation_heatmap/*
+!/08_classic_differentiation_heatmap/*.txt
+!/new_names_06-13/
+/new_names_06-13/*
+!/new_names_06-13/README.md
+
+# Office lock files, R / Python caches
+~$*
+.Rhistory
+.RData
+__pycache__/

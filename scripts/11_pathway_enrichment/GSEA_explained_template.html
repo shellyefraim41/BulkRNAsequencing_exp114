@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GSEA explained</title>
+<style>
+  :root {
+    --ink: #1f2430; --muted: #5d6472; --line: #dcd8d0; --paper: #ffffff; --soft: #f6f4f0;
+    --up: #c2402b; --down: #3c5488; --accent: #2c8da6; --note: #fdf6e6; --noteline: #e5a13b;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--soft); color: var(--ink);
+         font: 16px/1.6 "Segoe UI", system-ui, -apple-system, Helvetica, Arial, sans-serif; }
+  main { max-width: 980px; margin: 0 auto; padding: 32px 20px 80px; background: var(--paper); }
+  h1 { font-size: 30px; line-height: 1.2; margin: 8px 0 4px; }
+  h2 { font-size: 22px; margin: 48px 0 8px; padding-top: 12px; border-top: 1px solid var(--line); }
+  h3 { font-size: 17px; margin: 28px 0 6px; }
+  p, li { max-width: 78ch; }
+  .lead { font-size: 18px; color: var(--muted); margin-top: 0; }
+  .meta { font-size: 13px; color: var(--muted); }
+  nav { background: var(--soft); border: 1px solid var(--line); border-radius: 8px; padding: 12px 18px; margin: 20px 0; }
+  nav ol { margin: 4px 0; padding-left: 22px; columns: 2; column-gap: 32px; }
+  nav a { color: var(--ink); text-decoration: none; } nav a:hover { color: var(--accent); }
+  figure { margin: 18px 0 24px; }
+  figure img { width: 100%; height: auto; border: 1px solid var(--line); border-radius: 6px; background: #fff; }
+  figcaption { font-size: 14px; color: var(--muted); margin-top: 6px; max-width: none; }
+  .box { background: var(--note); border-left: 4px solid var(--noteline); padding: 10px 16px; border-radius: 4px; margin: 16px 0; }
+  .box p { margin: 6px 0; }
+  .key { background: #eef3f6; border-left: 4px solid var(--accent); padding: 10px 16px; border-radius: 4px; margin: 16px 0; }
+  .steps { counter-reset: s; list-style: none; padding-left: 0; }
+  .steps > li { counter-increment: s; position: relative; padding-left: 44px; margin: 14px 0; }
+  .steps > li::before { content: counter(s); position: absolute; left: 0; top: 0; width: 30px; height: 30px; border-radius: 50%;
+                        background: var(--down); color: #fff; font-weight: 600; text-align: center; line-height: 30px; }
+  table { border-collapse: collapse; width: 100%; font-size: 14.5px; margin: 12px 0 18px; }
+  th, td { border-bottom: 1px solid var(--line); padding: 7px 8px; text-align: left; vertical-align: top; }
+  th { background: var(--soft); font-weight: 600; }
+  td.up { background: #f8ded7; } td.down { background: #dbe2f0; } td.trend { color: var(--muted); font-style: italic; }
+  .tablewrap { overflow-x: auto; }
+  code { background: var(--soft); padding: 1px 5px; border-radius: 4px; font-size: 90%; }
+  .up-t { color: var(--up); font-weight: 600; } .down-t { color: var(--down); font-weight: 600; }
+  dl dt { font-weight: 600; margin-top: 10px; } dl dd { margin-left: 18px; }
+  .refs li { font-size: 14px; }
+  @media (max-width: 640px) { nav ol { columns: 1; } h1 { font-size: 25px; } }
+</style>
+</head>
+<body>
+<main>
+<p class="meta">Exp 114 (H78XMW) &middot; step 11, pathway enrichment &middot; written 2026-11-04</p>
+<h1>GSEA explained, using our own data</h1>
+<p class="lead">What gene set enrichment analysis does, how to read its numbers and plots, and what it says about Wnt, BMP, FGF and retinoic acid (RA) signalling in our cultures.</p>
+
+<nav>
+<strong>Contents</strong>
+<ol>
+  <li><a href="#s1">The question GSEA answers</a></li>
+  <li><a href="#s2">How it works, step by step</a></li>
+  <li><a href="#s3">Where the p-value and NES come from</a></li>
+  <li><a href="#s4">What "up", "down" and "no change" look like</a></li>
+  <li><a href="#s5">Two kinds of gene sets</a></li>
+  <li><a href="#s6">GSEA and the target-gene score</a></li>
+  <li><a href="#s7">How to read the results figure</a></li>
+  <li><a href="#s8">Our results in plain language</a></li>
+  <li><a href="#s9">What GSEA cannot tell you</a></li>
+  <li><a href="#s10">Glossary and files</a></li>
+</ol>
+</nav>
+
+<!-- ============================================================ -->
+<h2 id="s1">1. The question GSEA answers</h2>
+<p>GSEA (gene set enrichment analysis) asks one question about one comparison:</p>
+<div class="key"><p><strong>Do the genes of a group tend to go up together, go down together, or neither?</strong></p></div>
+<p>A <strong>gene set</strong> is a list of genes that belong together. Our main sets are the <em>target genes</em> of each pathway: genes the pathway itself switches on.</p>
+<ul>
+  <li><strong>BMP targets:</strong> ID1, ID2, ID3, ID4, SMAD6, SMAD7, BAMBI.</li>
+  <li><strong>Wnt targets:</strong> AXIN2, LEF1, SP5, NKD1, NOTUM, ZNRF3, RNF43, APCDD1, DKK1, LGR5, TCF7.</li>
+  <li><strong>FGF/ERK targets:</strong> SPRY1, SPRY2, SPRY4, DUSP6, IL17RD, ETV4, ETV5.</li>
+  <li><strong>RA targets:</strong> CYP26A1, CYP26B1, RARB, DHRS3, STRA6, CRABP2, RBP1, LRAT, NRIP1, TGM2, GPRC5A.</li>
+</ul>
+<p>If BMP signalling is stronger in one group, all of its targets should be higher there <em>together</em>. That joint movement is what GSEA detects.</p>
+
+<h3>Why not just count differentially expressed genes?</h3>
+<p>A DE gene list uses a cut-off (here padj &lt; 0.05 and more than 2-fold). That causes two problems:</p>
+<ul>
+  <li>A pathway can shift as a whole while each gene changes only 1.5-fold. No single gene passes the cut-off, so the pathway disappears from the DE list.</li>
+  <li>A gene list gives you genes, not an answer about the pathway.</li>
+</ul>
+<p>GSEA uses <em>every</em> gene with no cut-off, and gives one answer per gene set: a direction (NES) and a confidence (padj).</p>
+
+<!-- ============================================================ -->
+<h2 id="s2">2. How it works, step by step</h2>
+<p>Example: <strong>BMP targets, LBM vs LPM</strong>.</p>
+
+<figure>
+  <img src="GSEA_explainer/E1_how_GSEA_works_BMP_targets_LBM_vs_LPM.png" alt="GSEA plot for BMP targets, LBM vs LPM: running score falls steadily then drops sharply at the far right where all seven BMP targets sit">
+  <figcaption><strong>Figure E1.</strong> The classic GSEA plot.
+    <strong>Bottom:</strong> all 16,807 genes sorted by how much they change; left = higher in LBM, right = higher in LPM.
+    <strong>Middle:</strong> a tick for every BMP target gene, at its rank.
+    <strong>Top:</strong> the running enrichment score, walking from left to right along the list.</figcaption>
+</figure>
+
+<ol class="steps">
+  <li><strong>Rank every gene.</strong> All 16,807 genes are sorted from "most clearly higher in LBM" (left) to "most clearly higher in LPM" (right); unchanged genes are in the middle. The sorting value is the DESeq2 statistic (bottom panel). It combines how big the change is with how consistent it is across the 4 replicates, so a small but very reproducible change ranks above a big but noisy one.</li>
+  <li><strong>Mark the set's genes in the list</strong> (middle panel). The 7 BMP targets are not scattered: all of them are at the far right.
+    <table>
+      <tr><th>Gene</th><th>BAMBI</th><th>SMAD7</th><th>SMAD6</th><th>ID4</th><th>ID2</th><th>ID1</th><th>ID3</th></tr>
+      <tr><td>Rank (of 16,807)</td><td>16,609</td><td>16,724</td><td>16,771</td><td>16,778</td><td>16,794</td><td>16,799</td><td>16,806</td></tr>
+    </table>
+    ID3 is the 2nd most strongly reduced gene in the whole transcriptome when LPM becomes LBM.</li>
+  <li><strong>Walk down the list and keep a running score</strong> (top panel). Each gene that is <em>not</em> in the set pulls the score down a tiny step. Each gene that <em>is</em> in the set pushes it up a big step; bigger for genes with a bigger change. Over the full list the steps cancel out, so the line ends at 0.
+    <p>For the BMP targets, the line sinks slowly through 16,600 genes with no set genes and then shoots back up at the end, where all 7 targets come in a cluster.</p></li>
+  <li><strong>Read off the enrichment score (ES)</strong>: the furthest point from 0, marked with a dot. Here ES = &minus;0.99, almost the most extreme value possible (&minus;1). Negative means the set is concentrated at the right end, i.e. <span class="down-t">lower in LBM</span>; positive would mean <span class="up-t">higher in LBM</span>.</li>
+</ol>
+
+<div class="box"><p><strong>Rule of thumb for any GSEA plot:</strong> look at where the ticks sit. Ticks bunched at the left end mean the set is up in the first group. Ticks bunched at the right end mean it is down. Ticks spread evenly mean no change.</p></div>
+
+<!-- ============================================================ -->
+<h2 id="s3">3. Where the p-value and NES come from</h2>
+<p>An ES of &minus;0.99 sounds large, but is it? GSEA compares it with what random gene sets of the same size achieve. Figure E3 shows exactly that: 10,000 random sets of 7 genes, scored against the same LBM vs LPM ranking.</p>
+<figure>
+  <img src="GSEA_explainer/E3_random_sets_p_value.png" alt="Histogram of enrichment scores of 10,000 random 7-gene sets: two humps around -0.5 and +0.5, with the real BMP target score of -0.99 beyond all of them">
+  <figcaption><strong>Figure E3.</strong> Grey: enrichment scores of 10,000 random 7-gene sets. Blue line: the real BMP target set.</figcaption>
+</figure>
+<ul>
+  <li><strong>Why two humps?</strong> The ES is the furthest the line swings from 0, so even random genes always swing somewhat up or down by chance. A random set typically reaches about &plusmn;0.5.</li>
+  <li><strong>p-value:</strong> the share of random sets that reach the real ES or further. Here 0 of 10,000, so p is far below 0.0001. fgsea estimates such very small p-values precisely without drawing billions of random sets.</li>
+  <li><strong>NES (normalized enrichment score)</strong> = ES &divide; the average random ES of the same sign. Here &minus;0.99 &divide; 0.50 &asymp; <strong>&minus;1.97</strong>. NES makes sets of different sizes comparable: a 7-gene set and a 291-gene set have different random ranges.
+    <ul>
+      <li>|NES| around 1 is what chance produces.</li>
+      <li>|NES| of about 1.5 or more is usually significant.</li>
+      <li>|NES| near 2 or above is a strong, clean shift.</li>
+    </ul></li>
+  <li><strong>padj:</strong> we test 29 gene sets in each comparison, so the p-values are adjusted for multiple testing (Benjamini-Hochberg). <strong>padj &lt; 0.05 = significant.</strong></li>
+</ul>
+
+<!-- ============================================================ -->
+<h2 id="s4">4. What "up", "down" and "no change" look like</h2>
+<figure>
+  <img src="GSEA_explainer/E2_up_down_no_change.png" alt="Three GSEA plots: Wnt targets up in LBM vs LPM with ticks at the left; BMP targets down in LBM with ticks at the right; Wnt targets Gut Mesoderm vs Cardiac with ticks spread on both sides">
+  <figcaption><strong>Figure E2.</strong> Three real examples. The x-axis is the same ranked gene list as in Figure E1.</figcaption>
+</figure>
+<ul>
+  <li><strong>A. Up:</strong> Wnt targets in LBM vs LPM. Most ticks are at the far left (AXIN2, LEF1, DKK1, NKD1, APCDD1, ZNRF3, SP5); the line climbs fast, ES = +0.88, NES = +2.10, padj = 5&times;10<sup>&minus;5</sup>. <span class="up-t">Wnt signalling is higher in LBM.</span></li>
+  <li><strong>B. Down:</strong> the BMP targets from Figure E1. <span class="down-t">BMP signalling is lower in LBM.</span></li>
+  <li><strong>C. No clear change:</strong> Wnt targets in Gut Mesoderm vs Cardiac. Some targets go up (LEF1, DKK1 at the left) and others go down (SP5, APCDD1 at the right). The line wobbles both ways, NES = 0.88, padj = 0.64. The targets do not move together, so RA does not change overall Wnt activity in this lineage, even though a few individual Wnt genes change.</li>
+</ul>
+<p>Panel C is the important lesson: <strong>individual genes of a pathway can change while the pathway as a whole does not.</strong></p>
+
+<!-- ============================================================ -->
+<h2 id="s5">5. Two kinds of gene sets</h2>
+<p>We tested 29 gene sets: our 4 curated target lists plus 25 published sets (8 for Wnt, 5 for BMP, 6 for FGF, 6 for RA). They are not all the same kind of list.</p>
+<div class="tablewrap"><table>
+  <tr><th></th><th>Target sets</th><th>Pathway / component sets</th></tr>
+  <tr><td>Examples</td><td>"Wnt targets (curated)", "BMP targets (curated)", "FGF / ERK targets (curated)", "RA targets (curated)", "Wnt3a response (Willert 2002)", Hallmark Wnt</td>
+      <td>GO "canonical Wnt signaling", GO "response to BMP", Reactome "signaling by FGFR", GO "response to retinoic acid", KEGG, PID</td></tr>
+  <tr><td>What is in them</td><td>Genes the pathway <em>switches on</em> when it is active (often its own feedback inhibitors)</td>
+      <td>Everything involved: ligands, receptors, kinases, inhibitors, regulators, plus some targets</td></tr>
+  <tr><td>Size</td><td>7&ndash;40 genes</td><td>17&ndash;291 genes</td></tr>
+  <tr><td>"Up" means</td><td>the pathway is <strong>more active</strong></td><td>the cells express <strong>more of the machinery</strong>; that may or may not mean more signalling</td></tr>
+</table></div>
+
+<figure>
+  <img src="GSEA_explainer/E4_targets_vs_GO_set_Wnt_LBM_vs_LPM.png" alt="Left: Wnt targets up in LBM vs LPM; right: GO canonical Wnt signaling (291 genes) down in the same comparison">
+  <figcaption><strong>Figure E4.</strong> The same comparison (LBM vs LPM), two Wnt gene sets, opposite answers.</figcaption>
+</figure>
+<p>In LBM vs LPM the Wnt <em>targets</em> go <span class="up-t">up</span> (NES +2.10), but the 291-gene GO set "canonical Wnt signaling" goes <span class="down-t">down</span> (NES &minus;1.57).</p>
+<p>The two results don't contradict each other. The GO set contains many inhibitors and regulators, and many of them are expressed at lower levels in LBM. This happens when the pathway is driven hard from outside: the medium for LBM-type cells usually contains a Wnt activator such as CHIR99021, which acts inside the cell (it blocks GSK3) and makes ligands and receptors unnecessary.</p>
+<div class="box"><p><strong>Rule:</strong> to judge whether a pathway is more or less <em>active</em>, trust the target sets. Use the component sets as background: they tell you whether the cells are re-wiring the pathway.</p></div>
+
+<!-- ============================================================ -->
+<h2 id="s6">6. GSEA and the target-gene score: two views of the same genes</h2>
+<p>Figure 1 of the analysis (below) shows a <strong>target-gene score</strong> for each sample: the average z-score of the target genes, where 0 is the average of all 40 samples. The score and GSEA use the same target genes but ask different questions:</p>
+<ul>
+  <li><strong>Score:</strong> how high are the targets in this group, compared with all other groups? It is good for looking at all 10 groups at once.</li>
+  <li><strong>GSEA:</strong> in this one comparison, do the targets stand out from all the other genes that also change? It is good for a yes/no with a p-value.</li>
+</ul>
+<p>They usually agree. They can disagree when a comparison changes thousands of genes. Example: <strong>LPM vs hPSC, Wnt targets</strong>. The score rises from &minus;1.06 to 0.01, but GSEA gives NES 1.60, padj 0.08: just short of significant. So many genes change during hPSC &rarr; LPM that a moderate rise of the Wnt targets does not stand out from the crowd.</p>
+<figure>
+  <img src="1_target_gene_scores.png" alt="Bar and dot plot of Wnt, BMP and FGF target-gene scores in the 10 groups">
+  <figcaption><strong>Figure 1 of the analysis.</strong> Target-gene score per sample (points) and group mean (bars) for each pathway.</figcaption>
+</figure>
+
+<!-- ============================================================ -->
+<h2 id="s7">7. How to read the results figure (figure 4)</h2>
+<figure>
+  <img src="4_GSEA_Wnt_BMP_FGF_RA.png" alt="Dot plot of normalized enrichment scores for 29 gene sets in 9 comparisons">
+  <figcaption><strong>Figure 4 of the analysis.</strong> GSEA results for all 29 gene sets in all 9 comparisons.</figcaption>
+</figure>
+<ul>
+  <li><strong>Rows</strong> are gene sets, grouped by pathway: Wnt, BMP, FGF, RA. The curated target set is the top row of each block; read that row first.</li>
+  <li><strong>Columns</strong> are comparisons, written "<em>first</em> vs <em>second</em>", e.g. "LBM vs LPM".</li>
+  <li><strong>Colour</strong> is NES. <span class="up-t">Red</span> = the set is higher in the first group; <span class="down-t">blue</span> = higher in the second group (lower in the first).</li>
+  <li><strong>Dot size</strong> is significance (&minus;log<sub>10</sub> padj): bigger = more confident. A dot of size 1.3 is padj = 0.05.</li>
+  <li><strong>Faded dots</strong> are not significant (padj &ge; 0.05). Ignore their colour.</li>
+</ul>
+<p>Two examples:</p>
+<ul>
+  <li>In the BMP block, the "LBM vs LPM" column is all large blue dots. Every BMP gene set agrees that BMP signalling (and its machinery) is lower in LBM than in LPM.</li>
+  <li>In the RA block, the "+RA vs untreated" panel is red in all three lineages. Adding RA switches on the RA targets everywhere: a built-in positive control showing that the method finds a change we know is there.</li>
+</ul>
+
+<!-- ============================================================ -->
+<h2 id="s8">8. Our results in plain language</h2>
+<p>The table below uses the curated <strong>target sets</strong>: the readout of pathway activity.</p>
+<ul>
+  <li><span class="up-t">up</span> / <span class="down-t">down</span> = significant (padj &lt; 0.05) in the first group of the comparison.</li>
+  <li><em>trend</em> = padj between 0.05 and 0.1.</li>
+  <li>&ndash; = no clear change.</li>
+</ul>
+<div class="tablewrap"><table>
+  <tr><th>Comparison</th><th>Wnt targets</th><th>BMP targets</th><th>FGF / ERK targets</th><th>RA targets</th></tr>
+  <tr><th colspan="5">Differentiation</th></tr>
+  <tr><td>LPM vs hPSC</td><td class="trend">trend up (NES 1.60, padj 0.08)</td><td class="up">up (1.99, 7&times;10<sup>&minus;6</sup>)</td><td>&ndash; (1.21, 0.29)</td><td>&ndash; (1.28, 0.26)</td></tr>
+  <tr><td>LBM vs LPM</td><td class="up">up (2.10, 5&times;10<sup>&minus;5</sup>)</td><td class="down">down (&minus;1.97, 7&times;10<sup>&minus;9</sup>)</td><td class="down">down (&minus;1.91, 6&times;10<sup>&minus;6</sup>)</td><td class="down">down (&minus;1.62, 0.034)</td></tr>
+  <tr><td>Cardiac vs LPM</td><td class="trend">trend down (&minus;1.65, 0.071)</td><td class="trend">trend down (&minus;1.54, 0.085)</td><td>&ndash; (&minus;1.25, 0.30)</td><td>&ndash; (&minus;1.30, 0.25)</td></tr>
+  <tr><th colspan="5">+RA vs untreated</th></tr>
+  <tr><td>LPM+RA vs LPM</td><td>&ndash; (1.14, 0.39)</td><td class="down">down (&minus;1.76, 0.007)</td><td>&ndash; (1.11, 0.39)</td><td class="up">up (2.13, 1&times;10<sup>&minus;4</sup>)</td></tr>
+  <tr><td>LBM+RA vs LBM</td><td class="down">down (&minus;1.70, 0.020)</td><td>&ndash; (&minus;1.21, 0.29)</td><td>&ndash; (0.89, 0.61)</td><td class="up">up (2.19, 3&times;10<sup>&minus;6</sup>)</td></tr>
+  <tr><td>Gut Mesoderm vs Cardiac</td><td>&ndash; (0.89, 0.64)</td><td>&ndash; (&minus;1.20, 0.36)</td><td>&ndash; (1.52, 0.14)</td><td class="up">up (2.19, 6&times;10<sup>&minus;7</sup>)</td></tr>
+  <tr><th colspan="5">+RAA vs untreated</th></tr>
+  <tr><td>LPM+RAA vs LPM</td><td>&ndash; (&minus;1.38, 0.40)</td><td>&ndash; (&minus;0.73, 0.81)</td><td class="up">up (1.89, 0.017)</td><td>&ndash; (&minus;1.16, 0.48)</td></tr>
+  <tr><td>LBM+RAA vs LBM</td><td>&ndash; (&minus;0.96, 0.62)</td><td>&ndash; (1.33, 0.47)</td><td class="up">up (2.02, 3&times;10<sup>&minus;5</sup>)</td><td>&ndash; (1.12, 0.50)</td></tr>
+  <tr><td>Cardiac+RAA vs Cardiac</td><td>&ndash; (&minus;0.97, 0.66)</td><td>&ndash; (0.86, 0.76)</td><td>&ndash; (0.97, 0.66)</td><td>&ndash; (1.19, 0.50)</td></tr>
+</table></div>
+
+<h3>Differentiation</h3>
+<ul>
+  <li><strong>hPSC &rarr; LPM: BMP signalling switches on.</strong> All 7 BMP targets rise; the leading edge is ID1&ndash;ID4, SMAD6 and BAMBI. LPM is also where BMP4 mRNA itself is high (about 4,800 reads).</li>
+  <li><strong>LPM &rarr; LBM: Wnt goes up, while BMP and FGF go down.</strong> This is the clearest result in the analysis.
+    <ul>
+      <li>Wnt targets AXIN2, LEF1, DKK1, NKD1 and SP5 are among the most strongly induced genes in LBM.</li>
+      <li>The BMP targets drop 8&ndash;20&times; even though BMP4 mRNA stays high in LBM (about 6,500 reads). The cells make the ligand but do not respond to it. That points to a block at the receptor (a BMP receptor inhibitor such as LDN-193189 in the medium would do this) or to secreted antagonists; GREM1 is higher in LBM.</li>
+      <li>The FGF/ERK targets are the lowest of all groups. FGF8 is absent and FGF10 drops from 233 to 7 reads, so FGF signalling is weak in day-4 LBM.</li>
+      <li>The RA targets are also somewhat lower in LBM than in LPM (NES &minus;1.62, padj 0.034).</li>
+    </ul></li>
+  <li><strong>LPM &rarr; Cardiac:</strong> the Wnt targets trend down (most strongly SP5, NOTUM and RNF43). That fits the Wnt inhibition usually used for cardiac induction. BMP activity stays high.</li>
+</ul>
+
+<h3>Retinoic acid (+RA)</h3>
+<ul>
+  <li><strong>RA targets go up strongly in all three +RA groups</strong> (NES +2.1 to +2.2). This is the expected positive control: adding RA switches on CYP26A1, DHRS3, CRABP2, RARB and the other classic RA targets. The response is strongest in Gut Mesoderm, where RBP1, CYP26B1 and TGM2 are much higher than in any other group (heatmap 2).</li>
+  <li><strong>LBM+RA: Wnt activity goes down.</strong> DKK1, AXIN2 and APCDD1 fall, and the larger Wnt sets (Willert, Hallmark, Reactome) agree. RA also shuts off RSPO2, a Wnt amplifier (318 &rarr; 1 reads), and lowers WNT5A. It raises WNT2B 6&times; (24 &rarr; 146); WNT2B is the Wnt that starts the forelimb in the chick embryo (Kawakami et al. 2001).</li>
+  <li><strong>LPM+RA:</strong> BMP targets go slightly down; Wnt and FGF activity do not change.</li>
+  <li><strong>Gut Mesoderm vs Cardiac:</strong> none of the three target sets changes significantly. Some larger BMP and FGF <em>component</em> sets do go down. These sets include pathway genes that are lower in Gut Mesoderm (NOG 1,187 &rarr; 118, BMP4 3,519 &rarr; 972, BMP2 752 &rarr; 243 reads), while the targets themselves do not fall. See section 5.</li>
+</ul>
+
+<h3>RA antagonist (+RAA)</h3>
+<ul>
+  <li><strong>RA targets do not change with RAA</strong> in any lineage, and in the untreated groups they are already low (scores &minus;0.05 to &minus;0.68, versus +0.6 to +1.2 with RA). So the untreated cultures seem to have little RA signalling of their own for the antagonist to remove. This matches step 7, where RAA did not mirror RA.</li>
+  <li><strong>FGF/ERK targets go up</strong> in LPM+RAA and LBM+RAA (DUSP6, SPRY4, ETV4, ETV5, IL17RD), and in LBM+RAA they partly return toward LPM levels. RA and FGF signalling are classic opponents along the embryo's body axis (Diez del Corral et al. 2003), so one idea is that RAA releases FGF from RA repression. Our data argue against this simple model:
+    <ul>
+      <li>RAA does not lower the RA targets.</li>
+      <li>Adding RA does not lower the FGF targets.</li>
+    </ul>
+    The FGF/ERK rise may be an effect of the antagonist that is independent of RA target genes. Which compound and dose were used would help to interpret it.</li>
+  <li>Wnt and BMP activity do not change with RAA.</li>
+</ul>
+
+<div class="box"><p><strong>What would make this firmer:</strong> knowing the medium for each stage. If, for example, the LBM medium contains CHIR99021 (Wnt activator) and LDN-193189 (BMP receptor inhibitor), as in Yamada et al. 2021, then "Wnt high, BMP low" in LBM is the medium working as intended. The informative results are the ones the medium does <em>not</em> explain: the low FGF in LBM, the RA effects on Wnt in LBM, and the FGF rise with RAA.</p></div>
+
+<!-- ============================================================ -->
+<h2 id="s9">9. What GSEA cannot tell you</h2>
+<ul>
+  <li><strong>It is about the set as a whole, not about each gene.</strong> To see which genes drive a result, use the "leading-edge genes" column in the GSEA sheet of the Excel, or figure 5 (each target gene's fold change in each comparison).</li>
+  <li><strong>The answer is only as meaningful as the gene set.</strong> Component sets measure machinery, not activity (section 5). The FGF/ERK targets also respond to other growth-factor receptors (EGF, PDGF, IGF), so that row reports ERK activity from any of them.</li>
+  <li><strong>Small sets depend on few genes.</strong> With 7 genes, 2&ndash;3 genes moving strongly can make a result. Always check figure 5 or the leading edge.</li>
+  <li><strong>RNA, not protein or phosphorylation.</strong> Target genes are the best RNA readout of signalling, but a direct measurement (pSMAD1/5/9 for BMP, nuclear &beta;-catenin for Wnt, pERK for FGF) is the real test.</li>
+  <li><strong>Cell mixtures.</strong> If a culture contains another cell type (the Cardiac and Gut Mesoderm cultures contain some endothelial cells), that type's genes also shift the ranking.</li>
+  <li><strong>padj counts the 29 sets we chose</strong>, not every pathway in the genome. This is a hypothesis-driven test of four pathways, not a search for the most changed pathways overall.</li>
+  <li><strong>Targets that are also identity genes are left out of the scores.</strong> HOXA1, HOXB1, HOXB4, CDX1 and MEIS1/2 are RA targets, and MSX1/2 are BMP targets, but they also mark body position or limb identity. They are shown in heatmap 2 but are not part of the target scores or the curated GSEA sets.</li>
+</ul>
+
+<!-- ============================================================ -->
+<h2 id="s10">10. Glossary and files</h2>
+<dl>
+  <dt>Gene set</dt><dd>A list of genes that belong together (a pathway, its targets, a GO term).</dd>
+  <dt>Ranked list</dt><dd>All genes sorted by the DESeq2 statistic for one comparison, from most up to most down.</dd>
+  <dt>ES (enrichment score)</dt><dd>How far the running score swings from 0; between &minus;1 and +1. The sign gives the direction.</dd>
+  <dt>NES (normalized enrichment score)</dt><dd>ES divided by what random sets of the same size reach. Positive = higher in the first group of the comparison. |NES| &asymp; 1 is chance level; about 1.5 or more is usually significant.</dd>
+  <dt>p / padj</dt><dd>How often random sets do as well; padj is adjusted for testing 29 sets. padj &lt; 0.05 = significant.</dd>
+  <dt>Leading edge</dt><dd>The genes of the set that sit before the ES peak (for positive NES) or after it (for negative NES): the genes that drive the result.</dd>
+  <dt>Target-gene score</dt><dd>Our per-sample average z-score of a pathway's target genes (figure 1); 0 = average of all 40 samples.</dd>
+</dl>
+
+<h3>Files (folder <code>11_pathway_enrichment/</code>)</h3>
+<ul>
+  <li><code>1_target_gene_scores</code>: target-gene score per sample.</li>
+  <li><code>2_target_genes_heatmap</code>: every target gene in all 40 samples.</li>
+  <li><code>3_pathway_components_heatmap</code>: ligands, receptors and inhibitors.</li>
+  <li><code>4_GSEA_Wnt_BMP_FGF_RA</code>: the results figure explained in section 7.</li>
+  <li><code>5_target_genes_log2FC</code>: each target gene's fold change per comparison.</li>
+  <li><code>Pathway_enrichment.xlsx</code>, with these sheets:
+    <ul>
+      <li>Summary</li>
+      <li>GSEA: all results, with leading-edge genes</li>
+      <li>scores</li>
+      <li>target genes with references</li>
+      <li>components</li>
+      <li>gene set descriptions</li>
+    </ul></li>
+  <li><code>GSEA_explainer/</code>: the figures in this document (script <code>scripts/11_pathway_enrichment/02_GSEA_explainer_figures.R</code>).</li>
+</ul>
+
+<h3>References</h3>
+<ol class="refs">
+  <li>Subramanian A, et al. (2005). Gene set enrichment analysis: a knowledge-based approach for interpreting genome-wide expression profiles. PNAS 102, 15545-15550. PMID 16199517 (the GSEA method)</li>
+  <li>Korotkevich G, et al. Fast gene set enrichment analysis. bioRxiv, doi 10.1101/060012 (fgsea, the implementation used here)</li>
+  <li>Kawakami Y, et al. (2001). WNT signals control FGF-dependent limb initiation and AER induction in the chick embryo. Cell 104, 891-900. PMID 11290326</li>
+  <li>Diez del Corral R, et al. (2003). Opposing FGF and retinoid pathways control ventral neural pattern, neuronal differentiation, and segmentation during body axis extension. Neuron 40, 65-79. PMID 14527434</li>
+  <li>References for each target gene: the References sheet of <code>Pathway_enrichment.xlsx</code>.</li>
+</ol>
+<p class="meta">Written by Claude (AI) from the Exp 114 results. The citations were checked against PubMed, but please verify before citing.</p>
+</main>
+</body>
+</html>

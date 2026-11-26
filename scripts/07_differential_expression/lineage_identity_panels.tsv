@@ -1,0 +1,108 @@
+panel	expect	gene	marks	references
+hPSC	ON	POU5F1	pluripotency	R1; R2
+hPSC	ON	NANOG	pluripotency	R1; R2
+hPSC	ON	SOX2	pluripotency	R1; R2
+hPSC	ON	L1TD1	pluripotency	R14
+hPSC	ON	DPPA4	pluripotency	R2
+hPSC	ON	ZFP42	pluripotency	R1
+hPSC	ON	CRIPTO	pluripotency (TDGF1)	R1
+hPSC	ON	PRDM14	pluripotency	R3
+hPSC	OFF	TBXT	primitive streak	R4
+hPSC	OFF	MIXL1	primitive streak	R4
+hPSC	OFF	HAND1	lateral plate mesoderm	R4; R5
+hPSC	OFF	SOX17	endoderm	R28
+hPSC	OFF	PAX6	neuroectoderm	R29
+LPM	ON	HAND1	lateral plate mesoderm	R4; R5
+LPM	ON	FOXF1	lateral plate mesoderm	R4; R5
+LPM	ON	KDR	lateral / cardiac mesoderm	R4; R7
+LPM	ON	BMP4	lateral plate mesoderm	R4; R5
+LPM	ON	PDGFRA	mesoderm	R4; R7
+LPM	ON	GATA6	lateral / cardiac mesoderm	R5; R6
+LPM	ON	APLNR	lateral / cardiac mesoderm	R18
+LPM	ON	ISL1	lateral / splanchnic mesoderm	R5; R6
+LPM	OFF	NANOG	pluripotency	R1; R2
+LPM	OFF	POU5F1	pluripotency	R1; R2
+LPM	OFF	TBX6	paraxial mesoderm	R4
+LPM	OFF	MSGN1	paraxial mesoderm	R4
+LPM	OFF	SOX17	endoderm	R28
+LPM	OFF	FOXA2	endoderm	R28
+LPM	OFF	SOX1	neuroectoderm	R29
+LPM	OFF	PAX6	neuroectoderm	R29
+LBM	ON	PRRX1	limb-bud mesenchyme	R8
+LBM	ON	PRRX2	limb-bud mesenchyme	R8
+LBM	ON	MSX1	limb-bud mesenchyme	R8
+LBM	ON	MSX2	limb-bud mesenchyme	R8
+LBM	ON	TWIST1	limb-bud mesenchyme	R8
+LBM	ON	HAND2	posterior limb-bud mesenchyme	R8
+LBM	ON	MEIS2	proximal limb	R10; R12
+LBM	ON	LHX2	limb-bud mesenchyme	R8
+LBM	ON	LHX9	limb-bud mesenchyme	R8
+LBM	ON	SHOX2	proximal limb	R8
+LBM	ON	TBX5	limb field: forelimb	R9
+LBM	ON	TBX4	limb field: hindlimb	R9
+LBM	ON	PITX1	limb field: hindlimb	R9
+LBM	OFF	POU5F1	pluripotency	R1; R2
+LBM	OFF	NKX2-5	heart	R6
+LBM	OFF	MEOX1	paraxial mesoderm / somite	R4; R21
+LBM	OFF	TCF15	paraxial mesoderm / somite	R4
+LBM	OFF	CDH5	endothelium	R24
+LBM	OFF	FOXA2	endoderm	R28
+LBM+RA (forelimb)	ON	PRRX1	limb-bud mesenchyme	R8
+LBM+RA (forelimb)	ON	MSX1	limb-bud mesenchyme	R8
+LBM+RA (forelimb)	ON	TWIST1	limb-bud mesenchyme	R8
+LBM+RA (forelimb)	ON	HAND2	posterior limb-bud mesenchyme	R8
+LBM+RA (forelimb)	ON	MEIS1	proximal limb (RA-induced)	R10; R12
+LBM+RA (forelimb)	ON	MEIS2	proximal limb (RA-induced)	R10; R12
+LBM+RA (forelimb)	ON	TBX5	limb field: forelimb	R9
+LBM+RA (forelimb)	OFF	TBX4	limb field: hindlimb	R9
+LBM+RA (forelimb)	OFF	PITX1	limb field: hindlimb	R9
+LBM+RA (forelimb)	OFF	POU5F1	pluripotency	R1; R2
+LBM+RA (forelimb)	OFF	NKX2-5	heart	R6
+LBM+RA (forelimb)	OFF	MEOX1	paraxial mesoderm / somite	R4; R21
+LBM+RA (forelimb)	OFF	TCF15	paraxial mesoderm / somite	R4
+LBM+RA (forelimb)	OFF	FOXA2	endoderm	R28
+Cardiac	ON	NKX2-5	cardiac progenitors	R6; R7
+Cardiac	ON	GATA4	cardiac progenitors	R6; R7
+Cardiac	ON	TBX20	cardiac progenitors	R6
+Cardiac	ON	MEF2C	cardiac progenitors (second heart field)	R6
+Cardiac	ON	HAND1	cardiac progenitors (first heart field)	R6
+Cardiac	ON	HAND2	cardiac progenitors	R6
+Cardiac	ON	ISL1	cardiac progenitors (second heart field)	R5; R6
+Cardiac	ON	TBX5	cardiac progenitors (first heart field)	R6; R9
+Cardiac	ON	ACTC1	early sarcomere	R7
+Cardiac	ON	MYL7	early cardiomyocyte	R7
+Cardiac	ON	MYL4	early cardiomyocyte	R7
+Cardiac	late	MYH6	cardiomyocyte (expected low at day 4)	R7
+Cardiac	late	TNNT2	cardiomyocyte (expected low at day 4)	R7
+Cardiac	OFF	POU5F1	pluripotency	R1; R2
+Cardiac	OFF	PRRX1	limb-bud mesenchyme	R8
+Cardiac	OFF	PITX1	limb field: hindlimb	R9
+Cardiac	OFF	FOXA2	endoderm	R28
+Cardiac	other lineage	CDH5	endothelium	R24
+Cardiac	other lineage	PECAM1	endothelium	R24
+Cardiac	other lineage	SOX17	endothelium (FOXA2 off, so not endoderm)	R24
+Cardiac	other lineage	EMCN	endothelium	R24
+Cardiac	other lineage	TAL1	hemato-endothelial progenitors	R24
+Gut Mesoderm	ON	FOXF1	splanchnic / gut mesoderm	R4; R5
+Gut Mesoderm	ON	HAND1	lateral plate mesoderm	R4; R5
+Gut Mesoderm	ON	HLX	splanchnic / gut mesenchyme	R27
+Gut Mesoderm	ON	TCF21	splanchnic / septum transversum mesenchyme	R5; R11
+Gut Mesoderm	ON	WT1	septum transversum / mesothelium	R5; R11
+Gut Mesoderm	ON	HOXA5	foregut / lung mesenchyme (RA-induced)	R11; R15
+Gut Mesoderm	ON	HOXB5	foregut / lung mesenchyme	R15
+Gut Mesoderm	ON	MEIS2	RA-induced	R10; R12
+Gut Mesoderm	ON	BARX1	stomach mesenchyme	R11; R16
+Gut Mesoderm	ON	NKX3-2	stomach / spleen mesenchyme	R11
+Gut Mesoderm	OFF	POU5F1	pluripotency	R1; R2
+Gut Mesoderm	OFF	PRRX1	limb-bud mesenchyme	R8
+Gut Mesoderm	OFF	FOXA2	endoderm	R28
+Gut Mesoderm	other lineage	NKX2-5	heart	R6
+Gut Mesoderm	other lineage	CDH5	endothelium	R24
+Gut Mesoderm	other lineage	PECAM1	endothelium	R24
+Gut Mesoderm	other lineage	SOX17	endothelium (FOXA2 off, so not endoderm)	R24
+Gut Mesoderm	other lineage	EMCN	endothelium	R24
+RA response	RA	CYP26A1	direct RA target	R12; R13
+RA response	RA	RARB	direct RA target	R12; R13
+RA response	RA	DHRS3	direct RA target	R12
+RA response	RA	HOXA1	direct RA target	R12; R13
+RA response	RA	HOXB1	direct RA target	R12; R13

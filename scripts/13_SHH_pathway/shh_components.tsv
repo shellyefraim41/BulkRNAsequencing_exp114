@@ -1,0 +1,7 @@
+role	genes
+ligand	SHH IHH DHH
+ligand processing / release	HHAT DISP1 SCUBE2
+co-receptor	CDON BOC GAS1 LRP2
+signal transducer	SMO
+GLI transcription factor	GLI2 GLI3
+negative regulator	SUFU GPR161

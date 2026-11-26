@@ -1,0 +1,99 @@
+gene	group	what_it_is	known_marker_of	fits_group	comment	references
+NANOG	hPSC	Core pluripotency transcription factor	Pluripotent stem cells	Yes		R1; R2
+NANOGP8	hPSC	NANOG retrogene, almost identical in sequence to NANOG	Follows NANOG	Yes	Reads are probably partly NANOG-derived; not an independent marker	-
+SOX2	hPSC	Core pluripotency transcription factor (also neural progenitors)	Pluripotent stem cells	Yes		R1; R2
+PRDM14	hPSC	Transcriptional regulator required for hESC identity	Pluripotent stem cells; primordial germ cells	Yes		R3
+UTF1	hPSC	Transcriptional coactivator of undifferentiated ES cells	Pluripotent stem cells	Yes		R25
+HHLA1	hPSC	Transcript driven by an HERV-H retroviral LTR	HERV-H-driven transcripts are characteristic of hPSCs	Partly	Not part of standard marker panels	R30
+IDO1	hPSC	Tryptophan-degrading enzyme (kynurenine pathway)	Highly expressed in primed hPSCs; immune cells	Partly	Not a standard marker panel gene	-
+SOX3	hPSC	SoxB1 transcription factor (SOX2 paralog)	hPSC and early neuroectoderm	Partly		-
+SOX21	hPSC	SoxB2 transcription factor	Neural progenitors; also expressed in hPSCs	Partly		-
+OLIG3	hPSC	bHLH transcription factor	Dorsal neural tube progenitors	No (not a known marker)	Specific to hPSC here, but not a pluripotency marker	-
+LHX5	hPSC	LIM-homeodomain transcription factor	Anterior neural / forebrain progenitors	No (not a known marker)	Specific to hPSC here, but not a pluripotency marker	-
+FBP1	hPSC	Gluconeogenic enzyme (fructose-1,6-bisphosphatase)	-	No (not a known marker)		-
+ADAMTS8	hPSC	Secreted metalloprotease	-	No (not a known marker)		-
+LRAT	hPSC	Retinol esterification enzyme (vitamin A storage)	-	No (not a known marker)	Retinoid-metabolism gene	-
+MT1G	hPSC	Metallothionein (metal binding / stress)	-	No (not a known marker)		-
+APLNR	LPM	Apelin receptor	Early lateral / cardiac mesoderm and hemato-endothelial progenitors	Yes		R18
+EOMES	LPM	T-box transcription factor of the primitive streak; acts upstream of MESP1	Primitive streak / nascent cardiac mesoderm	Partly	Marks newly formed mesoderm (fits day 2)	R17
+CFC1	LPM	Cryptic, Nodal co-receptor in left-right patterning	Early mesendoderm / left lateral plate	Partly		R5
+MYL7	LPM	Atrial / early cardiomyocyte myosin light chain	Cardiomyocytes (early heart tube)	Partly	Unexpected: higher at day-2 LPM than in day-4 Cardiac	R7
+BHLHE41	LPM	Circadian bHLH repressor (DEC2)	-	No (not a known marker)		-
+EBF2	LPM	Early B-cell factor 2 transcription factor	Mesenchymal / brown-adipocyte progenitors	No (not a known marker)		-
+TRH	LPM	Thyrotropin-releasing hormone	Hypothalamus	No (not a known marker)		-
+SLCO2A1	LPM	Prostaglandin transporter	-	No (not a known marker)		-
+EN2	LPM	Engrailed 2 homeobox transcription factor	Midbrain-hindbrain boundary	No (not a known marker)		-
+DIO2	LPM	Thyroid hormone-activating deiodinase	-	No (not a known marker)		-
+TMPRSS11E	LPM	Transmembrane serine protease	-	No (not a known marker)		-
+GATM	LPM	Creatine biosynthesis enzyme	-	No (not a known marker)		-
+SPHK1	LPM	Sphingosine kinase 1	-	No (not a known marker)		-
+DLX2	LPM	Distal-less homeobox transcription factor	Forebrain; branchial arch / neural crest	No (not a known marker)		-
+MYRFL	LPM	Myelin regulatory factor-like	-	No (not a known marker)		-
+HHIPL2	LPM	Hedgehog-interacting protein-like 2	-	No (not a known marker)		-
+CYP26A1	LPM+RA	RA-degrading enzyme; direct RA target (negative feedback)	RA response	Yes (RA response)		R12; R13
+HOXA1	LPM+RA	Anterior Hox gene; direct RA target	RA response	Yes (RA response)		R12; R13
+ISX	LPM+RA	Intestine-specific homeobox transcription factor; induced by RA	Intestinal epithelium; RA response	Partly (RA response)		R26
+DUSP9	LPM+RA	ERK phosphatase	-	No (not a known marker)		-
+TNFSF15	LPM+RA	TNF-family ligand (TL1A / VEGI)	Endothelial cells	No (not a known marker)		-
+CD52	LPM+RA	GPI-anchored glycoprotein	Lymphocytes	No (not a known marker)		-
+AQP11	LPM+RA	Aquaporin 11	-	No (not a known marker)		-
+SMIM28	LPM+RA	Small integral membrane protein	-	No (not a known marker)		-
+CDH6	LPM+RA	K-cadherin	Kidney / intermediate mesoderm; neural crest	No (not a known marker)		-
+RGS13	LPM+RA	Regulator of G-protein signalling	-	No (not a known marker)		-
+PRRX1	LBM	Paired-related homeobox transcription factor	Limb-bud and LPM-derived mesenchyme	Yes		R8
+ALX4	LBM	Aristaless-like homeobox transcription factor	Anterior limb-bud mesenchyme; craniofacial mesenchyme	Yes		R8
+PITX1	LBM	Hindlimb-identity homeobox transcription factor	Hindlimb mesenchyme (also first branchial arch)	Yes	Hindlimb (not forelimb) marker; TBX4 is off in this dataset	R9
+RSPO2	LBM	R-spondin 2, Wnt potentiator	Limb development (needed for limb outgrowth)	Yes	Switched off by RA (318 -> 1)	R19
+AKAP4	LBM	Sperm fibrous-sheath protein	Sperm	No (not a known marker)	Unexpected; probably not biologically meaningful here	-
+TDO2	LBM	Tryptophan 2,3-dioxygenase	Liver	No (not a known marker)		-
+NPNT	LBM	Nephronectin (extracellular matrix)	Kidney development	No (not a known marker)		-
+POU3F2	LBM	POU-domain transcription factor (BRN2)	Neural progenitors	No (not a known marker)	Neural gene; not a limb marker	-
+ACKR3	LBM	Atypical chemokine receptor 3 (CXCR7)	-	No (not a known marker)		-
+CCDC184	LBM	Coiled-coil domain protein	-	No (not a known marker)		-
+PAPPA	LBM	IGFBP protease (pregnancy-associated plasma protein A)	-	No (not a known marker)		-
+GUCY1A1	LBM	Soluble guanylate cyclase subunit	Smooth muscle / vascular	No (not a known marker)		-
+PGR	LBM	Progesterone receptor	-	No (not a known marker)		-
+SULF1	LBM	Heparan sulfate 6-O-endosulfatase	-	No (not a known marker)		-
+GDNF	LBM	Glial cell line-derived neurotrophic factor	Kidney / neural development	No (not a known marker)		-
+EFHD1	LBM	EF-hand domain protein	-	No (not a known marker)		-
+RGS1	LBM	Regulator of G-protein signalling	-	No (not a known marker)		-
+DKK2	LBM	Wnt inhibitor (Dickkopf 2)	-	No (not a known marker)		-
+SMOC1	LBM+RA	SPARC-related modular calcium-binding protein	Needed for limb and eye development	Partly		R20
+MEOX1	LBM+RA	Mesenchyme homeobox transcription factor	Paraxial mesoderm / somites	Other lineage	Somite marker; not expected in limb mesenchyme	R21
+RFX6	LBM+RA	RFX-family transcription factor	Gut / pancreatic endocrine endoderm	Other lineage	Endoderm gene; FOXA2 is off, so probably not an endoderm population	R22
+FAP	LBM+RA	Fibroblast activation protein	Activated fibroblasts / mesenchyme	No (not a known marker)	General mesenchymal gene	-
+ZPLD1	LBM+RA	Zona pellucida-like domain protein	-	No (not a known marker)		-
+SCUBE1	LBM+RA	Signal peptide, CUB and EGF-like domain protein	-	No (not a known marker)		-
+SOWAHB	LBM+RA	Sosondowah ankyrin repeat protein	-	No (not a known marker)		-
+CA7	LBM+RA	Carbonic anhydrase 7	-	No (not a known marker)		-
+RAB38	LBM+RA	Small GTPase	Melanocytes	No (not a known marker)		-
+EDN3	LBM+RA	Endothelin 3	-	No (not a known marker)		-
+PLN	Cardiac	Phospholamban, sarcoplasmic-reticulum Ca2+ regulator	Cardiomyocytes	Yes		-
+PARM1	Cardiac	Mucin-like membrane protein	Enriched in heart / cardiomyocytes	Partly		-
+SOX17	Cardiac	SoxF transcription factor	Arterial endothelium; also definitive endoderm	Other lineage (endothelial)	FOXA2 is off, so this is endothelial, not endoderm	R24; R28
+EMCN	Cardiac	Endomucin	Venous / capillary endothelium	Other lineage (endothelial)		R24
+PLVAP	Cardiac	Plasmalemma vesicle-associated protein	Fenestrated endothelium	Other lineage (endothelial)		R24
+CD93	Cardiac	C1q receptor	Endothelial cells	Other lineage (endothelial)		R24
+FCN3	Cardiac	Ficolin 3	Lung / liver capillary endothelium	Other lineage (endothelial)		R24
+OIT3	Cardiac	Oncoprotein-induced transcript 3	Liver sinusoidal endothelium	Other lineage (endothelial)		-
+EPAS1	Cardiac	HIF-2 alpha transcription factor	Enriched in endothelium	Other lineage (endothelial)		R24
+MRC1	Cardiac	Mannose receptor C-type 1	Macrophages; liver sinusoidal endothelium	Other lineage (endothelial)		-
+RSPO3	Cardiac	R-spondin 3, Wnt potentiator	Expressed in endothelium; vascular development	Other lineage (endothelial)		-
+PDX1	Cardiac	Pancreatic and duodenal homeobox 1	Pancreas / duodenum endoderm	Other lineage	Modest level (~80 reads); FOXA2 is off	R23
+COLEC10	Cardiac	Collectin 10	Hepatic stellate cells	No (not a known marker)		-
+SLC18A1	Cardiac	Vesicular monoamine transporter 1	Neuroendocrine cells	No (not a known marker)		-
+G0S2	Cardiac	G0/G1 switch 2	-	No (not a known marker)		-
+TPPP	Cardiac	Tubulin polymerization-promoting protein	Oligodendrocytes	No (not a known marker)		-
+GJD2	Cardiac	Connexin 36	Neurons; pancreatic beta cells	No (not a known marker)		-
+VSTM2L	Cardiac	V-set and transmembrane domain protein	-	No (not a known marker)		-
+ZDHHC11B	Cardiac	Palmitoyltransferase (putative)	-	No (not a known marker)		-
+WT1	Gut Mesoderm	Wilms tumour 1 transcription factor	Septum transversum / mesothelium / proepicardium (splanchnic coelomic)	Yes	Only group that expresses WT1	R5; R11
+CYP26B1	Gut Mesoderm	RA-degrading enzyme; RA target	RA response	Yes (RA response)		R12
+THBD	Gut Mesoderm	Thrombomodulin	Endothelium; mesothelium	Partly		-
+LAMA4	Gut Mesoderm	Laminin alpha 4	Vascular basement membrane	No (not a known marker)		-
+CACNG4	Gut Mesoderm	Voltage-gated calcium channel gamma subunit	-	No (not a known marker)		-
+NPY5R	Gut Mesoderm	Neuropeptide Y receptor 5	-	No (not a known marker)		-
+THBS4	Gut Mesoderm	Thrombospondin 4	-	No (not a known marker)		-
+GJA3	Gut Mesoderm	Connexin 46	Lens	No (not a known marker)		-
+BCHE	Gut Mesoderm	Butyrylcholinesterase	-	No (not a known marker)		-
+TRIL	Gut Mesoderm	TLR4 interactor with leucine-rich repeats	-	No (not a known marker)		-

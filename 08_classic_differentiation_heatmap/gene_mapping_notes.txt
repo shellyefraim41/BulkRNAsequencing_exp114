@@ -1,0 +1,16 @@
+user_list: not found in annotation / not expressed: none
+user_plus_suggested: not found in annotation / not expressed: none
+user-list name mapping:
+  Sox2 -> SOX2
+  Nanog -> NANOG
+  Hand1 -> HAND1
+  FoxF1 -> FOXF1
+  ISL1 -> ISL1
+  NKX2.5 -> NKX2-5
+  Gata4 -> GATA4
+  HoxA5 -> HOXA5
+  PRRX1 -> PRRX1
+  MSX1 -> MSX1
+  TBX5 -> TBX5
+  TBX4 -> TBX4
+left out of the classical-route heatmaps: HOXA5

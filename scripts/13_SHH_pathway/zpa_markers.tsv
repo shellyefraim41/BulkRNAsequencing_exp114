@@ -1,0 +1,3 @@
+gene	role	references
+HAND2	bHLH TF of the posterior limb bud mesenchyme; needed to switch on SHH in the ZPA (also expressed in heart / LPM)	S13; S14
+HOXD13	5' Hoxd gene of the posterior distal limb bud; together with HAND2 activates SHH in the ZPA	S15; S16

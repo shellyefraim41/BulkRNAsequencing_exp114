@@ -1,0 +1,21 @@
+gene	role	references
+CYP26A1	RA-degrading enzyme; direct RAR target (RARE in promoter), induced by RA as negative feedback	R32; R33
+CYP26B1	RA-degrading enzyme; induced by RA	R33; R34
+CYP26C1	RA-degrading enzyme of the CYP26 family	R34
+RARB	RA receptor beta; classic direct target (RARE in promoter)	R31; R33
+DHRS3	Retinaldehyde reductase (lowers RA synthesis); RA-inducible, negative feedback	R39; R33
+STRA6	Retinol (vitamin A) uptake receptor; "stimulated by retinoic acid 6"	R38
+CRABP2	Cellular RA-binding protein 2; direct target (DR1/DR2 RAREs)	R40; R33
+RBP1	Cellular retinol-binding protein 1 (CRBP1); direct target (RARE in promoter)	R41; R33
+LRAT	Retinol esterification enzyme; induced by RA	R49; R33
+NRIP1	RIP140 co-repressor; induced by RA (negative feedback)	R46
+TGM2	Tissue transglutaminase; RA-inducible (retinoid response element)	R45; R33
+HOXA1	Most 3' HOXA gene; direct RA target (3' RARE enhancer)	R36; R33
+HOXB1	Most 3' HOXB gene; direct RA target (3' RARE)	R37; R33
+HOXB4	Anterior HOXB gene; RA-dependent enhancer	R42
+HOXD4	Anterior HOXD gene; RARE upstream of the gene	R43
+CDX1	Caudal-type homeobox; RA-regulated (RARE in promoter)	R44
+MEIS1	TALE homeobox; induced by RA in the proximal limb	R35; R34
+MEIS2	TALE homeobox; induced by RA in the proximal limb	R35; R34
+RARRES1	TIG1, "RA receptor responder 1"; RAR-responsive gene	R47
+GPRC5A	RAI3, RA-induced G-protein-coupled receptor	R48

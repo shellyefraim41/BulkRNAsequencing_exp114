@@ -1,0 +1,41 @@
+sample_id	sample_name	group	lineage	treatment	day	replicate	fastq	facility_bam
+1	H78XMW_1_hPSC_R1	hPSC	hPSC	none	0	1	H78XMW_1_hPSC_R1.fastq.gz	H78XMW_1_hPSC_R1_dedup-mapped-reads.bam
+2	H78XMW_2_hPSC_R2	hPSC	hPSC	none	0	2	H78XMW_2_hPSC_R2.fastq.gz	H78XMW_2_hPSC_R2_dedup-mapped-reads.bam
+3	H78XMW_3_hPSC_R3	hPSC	hPSC	none	0	3	H78XMW_3_hPSC_R3.fastq.gz	H78XMW_3_hPSC_R3_dedup-mapped-reads.bam
+4	H78XMW_4_hPSC_R4	hPSC	hPSC	none	0	4	H78XMW_4_hPSC_R4.fastq.gz	H78XMW_4_hPSC_R4_dedup-mapped-reads.bam
+5	H78XMW_5_LPM_R1	LPM	LPM	none	2	1	H78XMW_5_LPM_R1.fastq.gz	H78XMW_5_LPM_R1_dedup-mapped-reads.bam
+6	H78XMW_6_LPM_R2	LPM	LPM	none	2	2	H78XMW_6_LPM_R2.fastq.gz	H78XMW_6_LPM_R2_dedup-mapped-reads.bam
+7	H78XMW_7_LPM_R3	LPM	LPM	none	2	3	H78XMW_7_LPM_R3.fastq.gz	H78XMW_7_LPM_R3_dedup-mapped-reads.bam
+8	H78XMW_8_LPM_R4	LPM	LPM	none	2	4	H78XMW_8_LPM_R4.fastq.gz	H78XMW_8_LPM_R4_dedup-mapped-reads.bam
+9	H78XMW_9_LPM_+_RA_R1	LPM+RA	LPM	RA	2	1	H78XMW_9_LPM_+_RA_R1.fastq.gz	H78XMW_9_LPM_+_RA_R1_dedup-mapped-reads.bam
+10	H78XMW_10_LPM_+_RA_R2	LPM+RA	LPM	RA	2	2	H78XMW_10_LPM_+_RA_R2.fastq.gz	H78XMW_10_LPM_+_RA_R2_dedup-mapped-reads.bam
+11	H78XMW_11_LPM_+_RA_R3	LPM+RA	LPM	RA	2	3	H78XMW_11_LPM_+_RA_R3.fastq.gz	H78XMW_11_LPM_+_RA_R3_dedup-mapped-reads.bam
+12	H78XMW_12_LPM_+_RA_R4	LPM+RA	LPM	RA	2	4	H78XMW_12_LPM_+_RA_R4.fastq.gz	H78XMW_12_LPM_+_RA_R4_dedup-mapped-reads.bam
+13	H78XMW_13_LPM_+_RAA_R1	LPM+RAA	LPM	RAA	2	1	H78XMW_13_LPM_+_RAA_R1.fastq.gz	H78XMW_13_LPM_+_RAA_R1_dedup-mapped-reads.bam
+14	H78XMW_14_LPM_+_RAA_R2	LPM+RAA	LPM	RAA	2	2	H78XMW_14_LPM_+_RAA_R2.fastq.gz	H78XMW_14_LPM_+_RAA_R2_dedup-mapped-reads.bam
+15	H78XMW_15_LPM_+_RAA_R3	LPM+RAA	LPM	RAA	2	3	H78XMW_15_LPM_+_RAA_R3.fastq.gz	H78XMW_15_LPM_+_RAA_R3_dedup-mapped-reads.bam
+16	H78XMW_16_LPM_+_RAA_R4	LPM+RAA	LPM	RAA	2	4	H78XMW_16_LPM_+_RAA_R4.fastq.gz	H78XMW_16_LPM_+_RAA_R4_dedup-mapped-reads.bam
+17	H78XMW_17_LBM_R1	LBM	LBM	none	4	1	H78XMW_17_LBM_R1.fastq.gz	H78XMW_17_LBM_R1_dedup-mapped-reads.bam
+18	H78XMW_18_LBM_R2	LBM	LBM	none	4	2	H78XMW_18_LBM_R2.fastq.gz	H78XMW_18_LBM_R2_dedup-mapped-reads.bam
+19	H78XMW_19_LBM_R3	LBM	LBM	none	4	3	H78XMW_19_LBM_R3.fastq.gz	H78XMW_19_LBM_R3_dedup-mapped-reads.bam
+20	H78XMW_20_LBM_R4	LBM	LBM	none	4	4	H78XMW_20_LBM_R4.fastq.gz	H78XMW_20_LBM_R4_dedup-mapped-reads.bam
+21	H78XMW_21_Cardiac_R1	Cardiac	Cardiac	none	4	1	H78XMW_21_Cardiac_R1.fastq.gz	H78XMW_21_Cardiac_R1_dedup-mapped-reads.bam
+22	H78XMW_22_Cardiac_R2	Cardiac	Cardiac	none	4	2	H78XMW_22_Cardiac_R2.fastq.gz	H78XMW_22_Cardiac_R2_dedup-mapped-reads.bam
+23	H78XMW_23_Cardiac_R3	Cardiac	Cardiac	none	4	3	H78XMW_23_Cardiac_R3.fastq.gz	H78XMW_23_Cardiac_R3_dedup-mapped-reads.bam
+24	H78XMW_24_Cardiac_R4	Cardiac	Cardiac	none	4	4	H78XMW_24_Cardiac_R4.fastq.gz	H78XMW_24_Cardiac_R4_dedup-mapped-reads.bam
+25	H78XMW_25_LBM_+_RA_R1	LBM+RA	LBM	RA	4	1	H78XMW_25_LBM_+_RA_R1.fastq.gz	H78XMW_25_LBM_+_RA_R1_dedup-mapped-reads.bam
+26	H78XMW_26_LBM_+_RA_R2	LBM+RA	LBM	RA	4	2	H78XMW_26_LBM_+_RA_R2.fastq.gz	H78XMW_26_LBM_+_RA_R2_dedup-mapped-reads.bam
+27	H78XMW_27_LBM_+_RA_R3	LBM+RA	LBM	RA	4	3	H78XMW_27_LBM_+_RA_R3.fastq.gz	H78XMW_27_LBM_+_RA_R3_dedup-mapped-reads.bam
+28	H78XMW_28_LBM_+_RA_R4	LBM+RA	LBM	RA	4	4	H78XMW_28_LBM_+_RA_R4.fastq.gz	H78XMW_28_LBM_+_RA_R4_dedup-mapped-reads.bam
+29	H78XMW_29_Cardiac_+_RA_R1	Gut Mesoderm	Cardiac	RA	4	1	H78XMW_29_Cardiac_+_RA_R1.fastq.gz	H78XMW_29_Cardiac_+_RA_R1_dedup-mapped-reads.bam
+30	H78XMW_30_Cardiac_+_RA_R2	Gut Mesoderm	Cardiac	RA	4	2	H78XMW_30_Cardiac_+_RA_R2.fastq.gz	H78XMW_30_Cardiac_+_RA_R2_dedup-mapped-reads.bam
+31	H78XMW_31_Cardiac_+_RA_R3	Gut Mesoderm	Cardiac	RA	4	3	H78XMW_31_Cardiac_+_RA_R3.fastq.gz	H78XMW_31_Cardiac_+_RA_R3_dedup-mapped-reads.bam
+32	H78XMW_32_Cardiac_+_RA_R4	Gut Mesoderm	Cardiac	RA	4	4	H78XMW_32_Cardiac_+_RA_R4.fastq.gz	H78XMW_32_Cardiac_+_RA_R4_dedup-mapped-reads.bam
+33	H78XMW_33_LBM_+_RAA_R1	LBM+RAA	LBM	RAA	4	1	H78XMW_33_LBM_+_RAA_R1.fastq.gz	H78XMW_33_LBM_+_RAA_R1_dedup-mapped-reads.bam
+34	H78XMW_34_LBM_+_RAA_R2	LBM+RAA	LBM	RAA	4	2	H78XMW_34_LBM_+_RAA_R2.fastq.gz	H78XMW_34_LBM_+_RAA_R2_dedup-mapped-reads.bam
+35	H78XMW_35_LBM_+_RAA_R3	LBM+RAA	LBM	RAA	4	3	H78XMW_35_LBM_+_RAA_R3.fastq.gz	H78XMW_35_LBM_+_RAA_R3_dedup-mapped-reads.bam
+36	H78XMW_36_LBM_+_RAA_R4	LBM+RAA	LBM	RAA	4	4	H78XMW_36_LBM_+_RAA_R4.fastq.gz	H78XMW_36_LBM_+_RAA_R4_dedup-mapped-reads.bam
+37	H78XMW_37_Cardiac_+_RAA_R1	Cardiac+RAA	Cardiac	RAA	4	1	H78XMW_37_Cardiac_+_RAA_R1.fastq.gz	H78XMW_37_Cardiac_+_RAA_R1_dedup-mapped-reads.bam
+38	H78XMW_38_Cardiac_+_RAA_R2	Cardiac+RAA	Cardiac	RAA	4	2	H78XMW_38_Cardiac_+_RAA_R2.fastq.gz	H78XMW_38_Cardiac_+_RAA_R2_dedup-mapped-reads.bam
+39	H78XMW_39_Cardiac_+_RAA_R3	Cardiac+RAA	Cardiac	RAA	4	3	H78XMW_39_Cardiac_+_RAA_R3.fastq.gz	H78XMW_39_Cardiac_+_RAA_R3_dedup-mapped-reads.bam
+40	H78XMW_40_Cardiac_+_RAA_R4	Cardiac+RAA	Cardiac	RAA	4	4	H78XMW_40_Cardiac_+_RAA_R4.fastq.gz	H78XMW_40_Cardiac_+_RAA_R4_dedup-mapped-reads.bam

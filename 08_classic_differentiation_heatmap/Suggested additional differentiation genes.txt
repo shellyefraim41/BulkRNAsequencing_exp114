@@ -1,0 +1,63 @@
+# Suggested additions to "Classical differentiation genes.txt" (same format: "Category:" then one gene per line).
+# Only genes NOT already in the original list. Lines starting with # are comments.
+# Each gene appears once, under the population where it is the most characteristic marker.
+
+hPSC:
+POU5F1
+LIN28A
+DPPA4
+ZFP42
+# CRIPTO = TDGF1 (renamed by HGNC; Ensembl 114 uses CRIPTO)
+CRIPTO
+L1TD1
+PRDM14
+
+LPM:
+BMP4
+KDR
+PDGFRA
+GATA6
+OSR1
+FOXF2
+
+Cardiac:
+TBX20
+MEF2C
+MYL7
+MYL4
+ACTC1
+MYH6
+TNNT2
+
+Gut Mesoderm:
+# posterior (Hox 4-6) splanchnic / gut mesenchyme
+HOXA4
+HOXB4
+HOXB5
+HOXB6
+BARX1
+NKX3-2
+WT1
+TCF21
+
+LBM:
+PRRX2
+MSX2
+TWIST1
+SHOX2
+LHX2
+# (LHX9 dropped: only 2 reads across all 40 samples)
+MEIS1
+MEIS2
+HAND2
+PITX1
+
+RA response:
+# direct retinoic-acid targets, to show the RA / RAA effect
+CYP26A1
+RARB
+DHRS3
+STRA6
+CRABP2
+HOXA1
+HOXB1
