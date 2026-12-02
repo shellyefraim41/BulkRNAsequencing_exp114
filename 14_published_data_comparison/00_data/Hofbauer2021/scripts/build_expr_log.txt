@@ -1,0 +1,22 @@
+== Hofbauer2021
+files: 198; genes per file: 26485; duplicated symbols in source: 0
+symbols not current -> updated via unique alias: 1465; left as-is (unknown): 1198
+duplicate symbols collapsed (sum): 5
+Hofbauer2021: wrote 26480 genes x 198 samples -> D:/Users/Shelly/RNA sequencing Exp 114/14_published_data_comparison/00_data/Hofbauer2021/expr.tsv
+== Schmidt2023
+column-suffix vs title replicate agreement: 99/99
+genes in source: 58735
+mapped via our Ens114 table: 42158; via org.Hs.eg.db: 2324; unmapped (dropped): 14253 (counts in dropped rows: 0.77% of total)
+duplicate symbols collapsed (sum): 1221
+Schmidt2023: wrote 43261 genes x 99 samples -> D:/Users/Shelly/RNA sequencing Exp 114/14_published_data_comparison/00_data/Schmidt2023/expr.tsv
+== Okubo2021
+day0_20 file: 39452 genes x 33; atrial columns taken from V/A file: 2 (32880 genes)
+genes of day0_20 file absent from V/A file (atrial columns NA): 6707
+symbols not current -> updated via unique alias: 1132; left as-is (unknown): 12003
+duplicate symbols collapsed (sum): 3
+Okubo2021: wrote 39449 genes x 35 samples -> D:/Users/Shelly/RNA sequencing Exp 114/14_published_data_comparison/00_data/Okubo2021/expr.tsv
+== Palpant2017
+genes in source: 57773
+mapped via our Ens114 table: 39710; via org.Hs.eg.db: 2014; fallback to source gene_name (hg19-era Ensembl IDs, alias-updated): 16049
+duplicate symbols collapsed (max): 1776
+Palpant2017: wrote 55997 genes x 6 samples -> D:/Users/Shelly/RNA sequencing Exp 114/14_published_data_comparison/00_data/Palpant2017/expr.tsv

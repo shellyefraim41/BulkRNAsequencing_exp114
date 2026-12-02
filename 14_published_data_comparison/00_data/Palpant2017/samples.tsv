@@ -1,0 +1,7 @@
+sample	population	day	condition	replicate	our_group	role	notes
+C-EC_rep1	Day 5 cardiogenic-mesoderm-derived endothelial cells (C-EC)	5	cardiogenic mesoderm + VEGF/BMP4/bFGF/ascorbic acid	1	none	other	TruSeq poly-A; line=RUES2 hESC; source column='C-EC RNAseq rep1'; Endothelial (endocardial-like) lineage.
+C-EC_rep2	Day 5 cardiogenic-mesoderm-derived endothelial cells (C-EC)	5	cardiogenic mesoderm + VEGF/BMP4/bFGF/ascorbic acid	2	none	other	TruSeq poly-A; line=RUES2 hESC; source column='C-EC RNAseq rep2'; Endothelial (endocardial-like) lineage.
+H-EC_rep1	Day 5 hemogenic-mesoderm-derived endothelial cells (H-EC)	5	hemogenic mesoderm (high BMP4) + VEGF/BMP4/bFGF/ascorbic acid	1	none	other	TruSeq poly-A; line=RUES2 hESC; source column='H-EC RNAseq rep1'; Hemogenic endothelium (KDR+/CD34+).
+H-EC_rep2	Day 5 hemogenic-mesoderm-derived endothelial cells (H-EC)	5	hemogenic mesoderm (high BMP4) + VEGF/BMP4/bFGF/ascorbic acid	2	none	other	TruSeq poly-A; line=RUES2 hESC; source column='H-EC RNAseq rep2'; Hemogenic endothelium (KDR+/CD34+).
+CPC_rep1	Day 5 cardiac progenitor cells (CPC)	5	cardiogenic mesoderm (high Activin A) + WNT inhibition	1	CV	match	TruSeq poly-A; line=RUES2 hESC; source column='CPC RNA-seq rep1'; Bulk monolayer culture, unsorted.
+CPC_rep2	Day 5 cardiac progenitor cells (CPC)	5	cardiogenic mesoderm (high Activin A) + WNT inhibition	2	CV	match	TruSeq poly-A; line=RUES2 hESC; source column='CPC RNA-seq rep2'; Bulk monolayer culture, unsorted.

@@ -19,6 +19,18 @@
 !/new_names_06-13/
 /new_names_06-13/*
 !/new_names_06-13/README.md
+# Step 14: paper lists, per-dataset README / sample / marker tables and prep code (downloaded expression tables stay local)
+!/14_published_data_comparison/
+/14_published_data_comparison/*
+!/14_published_data_comparison/*.xlsx
+!/14_published_data_comparison/00_data/
+/14_published_data_comparison/00_data/*/*
+!/14_published_data_comparison/00_data/*/README.md
+!/14_published_data_comparison/00_data/*/samples.tsv
+!/14_published_data_comparison/00_data/*/markers.tsv
+!/14_published_data_comparison/00_data/*/scripts/
+!/14_published_data_comparison/00_data/*/code/
+!/14_published_data_comparison/00_data/_prep_scripts/
 
 # Office lock files, R / Python caches
 ~$*

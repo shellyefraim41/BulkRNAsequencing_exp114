@@ -1,0 +1,41 @@
+sample	population	day	condition	replicate	our_group	role	notes
+iPS_cells_1	iPSC	0	1231A3 hiPSC, undifferentiated (StemFit AK03N)	1	hPSC	reference	GSM9301767
+iPS_cells_2	iPSC	0	1231A3 hiPSC, undifferentiated (StemFit AK03N)	2	hPSC	reference	GSM9301768
+Cranial_neural_crest_cells_1	cranial neural crest cells (cNCC)	10-11	CD271-sorted NCC	1	none	other	GSM9301769
+Cranial_neural_crest_cells_2	cranial neural crest cells (cNCC)	10-11	CD271-sorted NCC	2	none	other	GSM9301770
+Expand_cranial_neural_crest_cells_1	expanded cNCC	PN4	expanded intermediate	1	none	other	GSM9301771
+Expand_cranial_neural_crest_cells_2	expanded cNCC	PN4	expanded intermediate	2	none	other	GSM9301772
+Cranial_neural_crest-derived_mesenchymal_stem_cells_1	cNCC-iMSC	PN5	iMSC (PRIME-XV XSFM)	1	none	other	GSM9301773
+Cranial_neural_crest-derived_mesenchymal_stem_cells_2	cNCC-iMSC	PN5	iMSC (PRIME-XV XSFM)	2	none	other	GSM9301774
+Trunk_neural_crest_cells_1	trunk neural crest cells (tNCC)	10-11	CD271-sorted NCC, RA from day 6	1	none	other	GSM9301775
+Trunk_neural_crest_cells_2	trunk neural crest cells (tNCC)	10-11	CD271-sorted NCC, RA from day 6	2	none	other	GSM9301776
+Expand_trunk_neural_crest_cells_1	expanded tNCC	PN4	expanded intermediate	1	none	other	GSM9301777
+Expand_trunk_neural_crest_cells_2	expanded tNCC	PN4	expanded intermediate	2	none	other	GSM9301778
+Trunk_neural_crest-derived_mesenchymal_stem_cells_1	tNCC-iMSC	PN5	iMSC	1	none	other	GSM9301779
+Trunk_neural_crest-derived_mesenchymal_stem_cells_2	tNCC-iMSC	PN5	iMSC	2	none	other	GSM9301780
+Somite_1	somite (SM)	8	presomitic mesoderm day 4 (DLL1+), then 4 d somite induction	1	none	other	GSM9301781
+Somite_2	somite (SM)	8	presomitic mesoderm day 4 (DLL1+), then 4 d somite induction	2	none	other	GSM9301782
+Expanded_somite_cells_1	expanded SM	PN4	expanded intermediate	1	none	other	GSM9301783
+Expanded_somite_cells_2	expanded SM	PN4	expanded intermediate	2	none	other	second column named 'Expanded_somite_cells_1' in the GEO file; renamed to _2 (GEO title 'Expanded somite cells, 2'); GSM9301784
+Somite-derived_mesenchymal_stem_cells_1	SM-iMSC	PN5	iMSC	1	none	other	GSM9301785
+Somite-derived_mesenchymal_stem_cells_2	SM-iMSC	PN5	iMSC	2	none	other	GSM9301786
+Lateral_plate_mesoderm_cells_1	lateral plate mesoderm (LPM)	2	day 0-1 mid primitive streak, day 1-2 A83-01 + BMP4 + C59 (Loh 2016 / Yamada 2021); KDR+PDGFRA+ sorted	1	LPM	match	same LPM induction as Yamada 2021 day 2, plus KDR+PDGFRA+ sorting; FOXF1, HAND2, ISL1 up (Fig. S5B); GSM9301787
+Lateral_plate_mesoderm_cells_2	lateral plate mesoderm (LPM)	2	day 0-1 mid primitive streak, day 1-2 A83-01 + BMP4 + C59 (Loh 2016 / Yamada 2021); KDR+PDGFRA+ sorted	2	LPM	match	same LPM induction as Yamada 2021 day 2, plus KDR+PDGFRA+ sorting; FOXF1, HAND2, ISL1 up (Fig. S5B); GSM9301788
+Expanded_lateral_plate_mesoderm_cells_1	expanded LPM	PN4	expanded intermediate (A83-01 only)	1	none	other	GSM9301789
+Expanded_lateral_plate_mesoderm_cells_2	expanded LPM	PN4	expanded intermediate (A83-01 only)	2	none	other	GSM9301790
+Lateral_plate_mesoderm-derived_mesenchymal_stem_cells_1	LPM-iMSC	PN5	iMSC	1	none	other	GSM9301791
+Lateral_plate_mesoderm-derived_mesenchymal_stem_cells_2	LPM-iMSC	PN5	iMSC	2	none	other	GSM9301792
+Limb_mesenchymal_cells_1	limb mesenchyme progenitors (Limb)	6	sorted LPM + 4 d Yamada 2021 LBM medium (A83-01, CHIR99021, LDN-193189) + RA; PDGFRA+KDR- sorted on day 6	1	Forelimb	match	CAVEAT: mapped to Forelimb because the protocol is Yamada LBM + RA (= our LBM + RA). But: day 6 not 4; FACS-sorted; the paper calls it 'limb mesenchyme' with no forelimb/hindlimb identity and reports PITX1, IRX3 and TBX5 up (Fig. S6B); the Methods medium list omits RA although Results say RA was added. LBM is the alternative mapping; GSM9301793
+Limb_mesenchymal_cells_2	limb mesenchyme progenitors (Limb)	6	sorted LPM + 4 d Yamada 2021 LBM medium (A83-01, CHIR99021, LDN-193189) + RA; PDGFRA+KDR- sorted on day 6	2	Forelimb	match	CAVEAT: mapped to Forelimb because the protocol is Yamada LBM + RA (= our LBM + RA). But: day 6 not 4; FACS-sorted; the paper calls it 'limb mesenchyme' with no forelimb/hindlimb identity and reports PITX1, IRX3 and TBX5 up (Fig. S6B); the Methods medium list omits RA although Results say RA was added. LBM is the alternative mapping; GSM9301794
+Expanded_limb_mesenchymal_cells_1	expanded Limb	PN4	expanded intermediate (ExpLBM-type medium)	1	none	other	GSM9301795
+Expanded_limb_mesenchymal_cells_2	expanded Limb	PN4	expanded intermediate (ExpLBM-type medium)	2	none	other	GSM9301796
+Limb_mesenchyme-derived_mesenchymal_stem_cells_1	Limb-iMSC	PN5	iMSC	1	none	other	GSM9301797
+Limb_mesenchyme-derived_mesenchymal_stem_cells_2	Limb-iMSC	PN5	iMSC	2	none	other	GSM9301798
+Bone_marrow-derived_mesenchymal_stem_cells_1	BM-MSC	NA	tissue-derived MSC	1	none	other	GSM9301799
+Bone_marrow-derived_mesenchymal_stem_cells_2	BM-MSC	NA	tissue-derived MSC	2	none	other	GSM9301800
+Bone_marrow-derived_mesenchymal_stem_cells_3	BM-MSC	NA	tissue-derived MSC	3	none	other	GSM9301801
+Adipose_tissue-derived_mesenchymal_stem_cells_1	ADSC	NA	tissue-derived MSC	1	none	other	GSM9301802
+Adipose_tissue-derived_mesenchymal_stem_cells_2	ADSC	NA	tissue-derived MSC	2	none	other	GSM9301803
+Adipose_tissue-derived_mesenchymal_stem_cells_3	ADSC	NA	tissue-derived MSC	3	none	other	GSM9301804
+Dental_pulp-derived_mesenchymal_stem_cells_1	DPSC	NA	tissue-derived MSC	1	none	other	GSM9301805
+Fibro/adipogenic_progenitor_(FAP)_cells_1	FAP	NA	tissue-derived fibro/adipogenic progenitors	1	none	other	GSM9301806

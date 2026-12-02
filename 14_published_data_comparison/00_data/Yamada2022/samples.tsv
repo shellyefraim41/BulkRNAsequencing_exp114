@@ -1,0 +1,5 @@
+sample	population	day	condition	replicate	our_group	role	notes
+D4_rep1	PRRX1+ LBM-like cells (Day 4)	4	standard protocol: hPSC cultured 3 d before induction (Pluripotent: 3 days), LPM day 2, LBM-like day 4	1	LBM	match	GSM5915214; counts identical to Yamada2021 Day4_rep1 (same library): not independent evidence
+D4_rep2	PRRX1+ LBM-like cells (Day 4)	4	standard protocol: hPSC cultured 3 d before induction (Pluripotent: 3 days), LPM day 2, LBM-like day 4	2	LBM	match	GSM5915215; counts identical to Yamada2021 Day4_rep2 (same library): not independent evidence
+D4ND1wk_rep1	PRRX1-low Day 4 cells	4	hPSC cultured 7 d to high density before induction (Pluripotent: 7 days), then same LPM/LBM-like protocol	1	none	other	GSM5915216; failed LBM induction (PRRX1-tdTomato low, CD49f+); paper only speculates a cardiac-mesoderm bias, so not mapped
+D4ND1wk_rep2	PRRX1-low Day 4 cells	4	hPSC cultured 7 d to high density before induction (Pluripotent: 7 days), then same LPM/LBM-like protocol	2	none	other	GSM5915217; failed LBM induction (PRRX1-tdTomato low, CD49f+); paper only speculates a cardiac-mesoderm bias, so not mapped

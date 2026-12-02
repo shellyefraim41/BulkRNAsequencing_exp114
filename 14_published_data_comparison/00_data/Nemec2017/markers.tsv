@@ -1,0 +1,2 @@
+gene	population	our_group	evidence
+RXFP1	Hindlimb bud E11.0 (HL-restricted gene)	LBM	Nemec 2017, Results 'The HL and FL programs are defined by a limited number of limb type-restricted genes' (Fig. 1): Rxfp1 'shows HL-restricted expression' (restricted = log2FC > 3). Read from publisher page (not in PMC). In de.tsv: log2FC +7.66 (HL), FDR 3.9e-93.

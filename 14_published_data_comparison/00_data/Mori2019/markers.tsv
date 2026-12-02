@@ -1,0 +1,3 @@
+gene	population	our_group	evidence
+PDGFRA	Limb bud mesenchyme (ES-HLB, ES-FLB, E10.5 hindlimb bud)	LBM;Forelimb	Mori 2019, Fig. 1d,e legend: 'Hindlimb bud mesenchymal cells (Pitx1+, PDGFRa+)'; Fig. 2c legend: 'Forelimb bud mesenchymal cells (Tbx5+, PDGFRa+)'; Results: 'Pitx1-positive cells matured into mesenchymal cells expressing PDGFR (Fig. 1d, e)'
+IRX3	Limb bud mesenchyme, anterior (ES-HLB and ES-FLB)	LBM;Forelimb	Mori 2019, Fig. 1e and Fig. 2c legends: 'A-P markers (A: Irx3, P: Hand2::mEGFP) are expressed in ES-HLB' / '... in ES-FLB cells'; Results: 'Irx3 and Hand2 that are anterior and posterior markers respectively, were expressed in the inner mesenchyme of ES-HLB'

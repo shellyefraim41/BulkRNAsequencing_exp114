@@ -10,15 +10,21 @@
 #   differs        = LRT padj < 0.05 (07_differential_expression, ~group vs ~1) and >= 2-fold between
 #                    the highest and lowest group mean
 #   no difference  = expressed but fails the above; "expressed in all groups" if every group mean >= 10 reads
+# no_raa = TRUE (set by 03_hox_heatmaps_without_RAA.R): the three +RAA groups are left out; z-scores over the
+#   remaining 28 samples, LRT refitted on those 7 groups only; outputs in 09_Hox_genes/without_RAA/.
 suppressPackageStartupMessages({ library(DESeq2) })
 
+if (!exists("no_raa")) no_raa <- FALSE
 proj   <- "D:/Users/Shelly/RNA sequencing Exp 114"
-outdir <- file.path(proj, "09_Hox_genes")
+outdir <- if (no_raa) file.path(proj, "09_Hox_genes/without_RAA") else file.path(proj, "09_Hox_genes")
 dir.create(outdir, recursive = TRUE, showWarnings = FALSE)
 source(file.path(proj, "scripts/common/palette.R"))         # group_levels, group_pal, group_title
 source(file.path(proj, "scripts/common/heatmap_utils.R"))   # z_fun, save_heatmap
+if (no_raa) group_levels <- group_levels[!grepl("\\+RAA$", group_levels)]
+ttl_note <- if (no_raa) " (without +RAA groups)" else ""
 
 ss  <- read.delim(file.path(proj, "00_raw_data/metadata/samplesheet.tsv"), check.names = FALSE)
+ss  <- ss[ss$group %in% group_levels, ]
 ss  <- ss[order(factor(ss$group, levels = group_levels), ss$replicate), ]
 cnt <- read.delim(file.path(proj, "05_quantification/gene_counts_H78XMW.tsv"), check.names = FALSE)
 lrt <- read.delim(file.path(proj, "07_differential_expression/lrt_any_group_difference.tsv"))
@@ -35,6 +41,13 @@ m <- m[!startsWith(rownames(m), "ERCC-") & rowSums(m) > 0, ]
 dds <- DESeqDataSetFromMatrix(m, data.frame(row.names = ss$sample_name, g = factor(ss$group)), ~ 1)
 sizeFactors(dds) <- sf$size_factor[match(ss$sample_name, sf$sample)]   # same normalization as the rest
 vs <- assay(vst(dds, blind = TRUE))
+if (no_raa) {   # "differs" must not depend on the +RAA groups: LRT (~group vs ~1) on the remaining samples only
+  keep <- rowSums(m >= 10) >= 4                                   # same filter as the 40-sample model
+  d2 <- DESeqDataSetFromMatrix(m[keep, ], data.frame(row.names = ss$sample_name, group = factor(make.names(ss$group))), ~ group)
+  sizeFactors(d2) <- sizeFactors(dds)
+  r2 <- results(DESeq(d2, test = "LRT", reduced = ~ 1, quiet = TRUE))
+  lrt <- data.frame(GeneID = rownames(r2), padj = r2$padj)
+}
 
 nc <- matrix(0, nrow(hox), nrow(ss), dimnames = list(hox$gene_name, ss$sample_name))
 ok <- hox$GeneID %in% rownames(m)
@@ -65,6 +78,7 @@ z[hox$status == "not expressed", ] <- NA
 hox_heatmap <- function(rows, row_split, row_title, split_cols, title, base,
                         grp_order = group_levels, col_titles = group_title(grp_order)) {
   zz <- z[rows, , drop = FALSE]
+  title <- sub("(\n|$)", paste0(ttl_note, "\\1"), title)   # "(without +RAA groups)" at the end of the first line
   left <- if (is.null(split_cols)) NULL else
     rowAnnotation(block = row_split, col = list(block = split_cols), show_legend = FALSE,
                   show_annotation_name = FALSE, simple_anno_size = unit(3, "mm"))

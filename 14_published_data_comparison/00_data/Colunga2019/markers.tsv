@@ -1,0 +1,3 @@
+gene	population	our_group	evidence
+TBX18	MesoT (hPSC-derived mesothelium-lineage progenitor)	pSp-LPM	Colunga 2019, Results + Fig. 1B,C, S1E-G: 'MesoT cells exhibit characteristics of embryonic mesothelium at the molecular level such as the expression of transcription factors WT1, TBX18, and TCF21'
+NT5E	MesoT (hPSC-derived mesothelium-lineage progenitor)	pSp-LPM	Colunga 2019, Results + Fig. 4E-G: 'we identified several cell surface markers expressed on the surface of MesoT cells that were absent on SplM ... include CD44, CD73, and CD105' (CD73 = NT5E; used to sort clonal MesoT)

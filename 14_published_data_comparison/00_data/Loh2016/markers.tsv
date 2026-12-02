@@ -1,0 +1,3 @@
+gene	population	our_group	evidence
+LRRC32	day-3 GARP+ cardiac mesoderm (D3GARPpCrdcM)	CV	'GARP marked day 3 NKX2.5-GFP+ cardiac mesoderm; neither marker was expressed by undifferentiated hESCs' (Fig. S7d); GARP = LRRC32
+FENDRR	day-3 GARP+ cardiac mesoderm (D3GARPpCrdcM)	CV	'human FENDRR was likewise expressed in hESC-derived cardiac mesoderm' (bulk RNA-seq section)

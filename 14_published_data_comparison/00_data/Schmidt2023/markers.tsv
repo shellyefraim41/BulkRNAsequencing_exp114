@@ -1,0 +1,3 @@
+gene	population	our_group	evidence
+HOXB1	Atria (pSHF; RA from patterning stage 1), d3.5	pSp-LPM	bioRxiv preprint (10.1101/2022.07.14.499699), Fig. 1D-F: 'pSHF markers (HOXB1, HOXA1, FOXF1 (77%, protein level)) were hardly detectable in the aSHF and FHF progenitors'; HOXB1 RNAscope mutually exclusive with TBX1 at d3.5.
+HOXA1	Atria (pSHF; RA from patterning stage 1), d3.5	pSp-LPM	bioRxiv preprint (10.1101/2022.07.14.499699), Fig. 1D-E: RA 'activates the pSHF regulators (HOXB1, HOXA1, TBX5)'; HOXA1 listed among pSHF markers absent from aSHF/FHF progenitors at d3.5.

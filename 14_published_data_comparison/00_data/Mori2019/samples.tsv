@@ -1,0 +1,28 @@
+sample	population	day	condition	replicate	our_group	role	notes
+BA_No1	Branchial arch (embryo)	E10.5	ICR mouse embryo tissue	1	none	other	GSM3597604
+BA_No2	Branchial arch (embryo)	E10.5	ICR mouse embryo tissue	2	none	other	GSM3597605
+BA_No3	Branchial arch (embryo)	E10.5	ICR mouse embryo tissue	3	none	other	GSM3597606
+CA_No1	Heart / cardiac (embryo)	E10.5	ICR mouse embryo tissue	1	none	other	GSM3597607 (GEO title Ca_No1). Differentiated embryonic heart; nearest in vivo tissue to our CV but much later, so role=other.
+CA_No2	Heart / cardiac (embryo)	E10.5	ICR mouse embryo tissue	2	none	other	GSM3597608 (GEO title Ca_No2). Differentiated embryonic heart; nearest in vivo tissue to our CV but much later, so role=other.
+CA_No3	Heart / cardiac (embryo)	E10.5	ICR mouse embryo tissue	3	none	other	GSM3597609 (GEO title Ca_No3). Differentiated embryonic heart; nearest in vivo tissue to our CV but much later, so role=other.
+Tailbud_No1	Tail bud (embryo)	E10.5	ICR mouse embryo tissue	1	none	other	GSM3597610
+Tailbud_No2	Tail bud (embryo)	E10.5	ICR mouse embryo tissue	2	none	other	GSM3597611
+Tailbud_No3	Tail bud (embryo)	E10.5	ICR mouse embryo tissue	3	none	other	GSM3597612
+LB_F_10_1	Forelimb bud (embryo, early)	E9.75 (GEO: E10.0)	ICR mouse embryo forelimb bud	1	Forelimb	match	GSM3597613. GEO says age E10.0; paper Fig. 3 legend says E9.75 ('F_early, E9.75; H_early, E10.25'). Whole bud (mesenchyme + ectoderm).
+LB_F_10_2	Forelimb bud (embryo, early)	E9.75 (GEO: E10.0)	ICR mouse embryo forelimb bud	2	Forelimb	match	GSM3597614. GEO says age E10.0; paper Fig. 3 legend says E9.75 ('F_early, E9.75; H_early, E10.25'). Whole bud (mesenchyme + ectoderm).
+LB_F_10_3	Forelimb bud (embryo, early)	E9.75 (GEO: E10.0)	ICR mouse embryo forelimb bud	3	Forelimb	match	GSM3597615. GEO says age E10.0; paper Fig. 3 legend says E9.75 ('F_early, E9.75; H_early, E10.25'). Whole bud (mesenchyme + ectoderm).
+LB_H_10_1	Hindlimb bud (embryo, early)	E10.25 (GEO: E10.0)	ICR mouse embryo hindlimb bud	1	LBM	match	GSM3597619. GEO says age E10.0; paper Fig. 3 legend says E10.25 ('F_early, E9.75; H_early, E10.25'). Whole bud. Hindlimb mapped to LBM because our untreated LBM looks hindlimb-like.
+LB_H_10_2	Hindlimb bud (embryo, early)	E10.25 (GEO: E10.0)	ICR mouse embryo hindlimb bud	2	LBM	match	GSM3597620. GEO says age E10.0; paper Fig. 3 legend says E10.25 ('F_early, E9.75; H_early, E10.25'). Whole bud. Hindlimb mapped to LBM because our untreated LBM looks hindlimb-like.
+LB_H_10_3	Hindlimb bud (embryo, early)	E10.25 (GEO: E10.0)	ICR mouse embryo hindlimb bud	3	LBM	match	GSM3597621. GEO says age E10.0; paper Fig. 3 legend says E10.25 ('F_early, E9.75; H_early, E10.25'). Whole bud. Hindlimb mapped to LBM because our untreated LBM looks hindlimb-like.
+LB_F_10.5_1	Forelimb bud (embryo)	E10.5	ICR mouse embryo forelimb bud	1	Forelimb	match	GSM3597616. Whole bud.
+LB_F_10.5_2	Forelimb bud (embryo)	E10.5	ICR mouse embryo forelimb bud	2	Forelimb	match	GSM3597617. Whole bud.
+LB_F_10.5_3	Forelimb bud (embryo)	E10.5	ICR mouse embryo forelimb bud	3	Forelimb	match	GSM3597618. Whole bud.
+LB_H_10.5_1	Hindlimb bud (embryo)	E10.5	ICR mouse embryo hindlimb bud	1	LBM	match	GSM3597622. Whole bud. Hindlimb mapped to LBM (our untreated LBM looks hindlimb-like).
+LB_H_10.5_2	Hindlimb bud (embryo)	E10.5	ICR mouse embryo hindlimb bud	2	LBM	match	GSM3597623. Whole bud. Hindlimb mapped to LBM (our untreated LBM looks hindlimb-like). QC WARNING: outlier - ~7400 zero genes after ortholog mapping (others ~2000-2900), log-CPM correlation 0.64 with its replicates (others 0.99); e.g. Hand2 = 0. Recommend excluding.
+LB_H_10.5_3	Hindlimb bud (embryo)	E10.5	ICR mouse embryo hindlimb bud	3	LBM	match	GSM3597624. Whole bud. Hindlimb mapped to LBM (our untreated LBM looks hindlimb-like).
+FACS_F-ag_No1	mESC-derived forelimb-type bud mesenchyme (ES-FLB), FACS Hand2::mEGFP+	day 9	EB5 Hand2::mEGFP mESC aggregates; 1 uM all-trans RA on days 5-6; sorted day 9 (96 aggregates/sample)	1	Forelimb	match	GSM3597625. In vitro, RA-induced forelimb identity (Tbx5+, Pitx1-) - same logic as our Forelimb (LBM + RA).
+FACS_F-ag_No2	mESC-derived forelimb-type bud mesenchyme (ES-FLB), FACS Hand2::mEGFP+	day 9	EB5 Hand2::mEGFP mESC aggregates; 1 uM all-trans RA on days 5-6; sorted day 9 (96 aggregates/sample)	2	Forelimb	match	GSM3597626. In vitro, RA-induced forelimb identity (Tbx5+, Pitx1-) - same logic as our Forelimb (LBM + RA).
+FACS_F-ag_No3	mESC-derived forelimb-type bud mesenchyme (ES-FLB), FACS Hand2::mEGFP+	day 9	EB5 Hand2::mEGFP mESC aggregates; 1 uM all-trans RA on days 5-6; sorted day 9 (96 aggregates/sample)	3	Forelimb	match	GSM3597627. In vitro, RA-induced forelimb identity (Tbx5+, Pitx1-) - same logic as our Forelimb (LBM + RA).
+FACS_H-ag_No1	mESC-derived hindlimb-type bud mesenchyme (ES-HLB), FACS Hand2::mEGFP+	day 9	EB5 Hand2::mEGFP mESC aggregates; no RA; sorted day 9 (96 aggregates/sample)	1	LBM	match	GSM3597628. In vitro default (no RA) hindlimb identity (Pitx1+, Tbx4+, Tbx5-), mapped to our untreated LBM.
+FACS_H-ag_No2	mESC-derived hindlimb-type bud mesenchyme (ES-HLB), FACS Hand2::mEGFP+	day 9	EB5 Hand2::mEGFP mESC aggregates; no RA; sorted day 9 (96 aggregates/sample)	2	LBM	match	GSM3597629. In vitro default (no RA) hindlimb identity (Pitx1+, Tbx4+, Tbx5-), mapped to our untreated LBM.
+FACS_H-ag_No3	mESC-derived hindlimb-type bud mesenchyme (ES-HLB), FACS Hand2::mEGFP+	day 9	EB5 Hand2::mEGFP mESC aggregates; no RA; sorted day 9 (96 aggregates/sample)	3	LBM	match	GSM3597630. In vitro default (no RA) hindlimb identity (Pitx1+, Tbx4+, Tbx5-), mapped to our untreated LBM.

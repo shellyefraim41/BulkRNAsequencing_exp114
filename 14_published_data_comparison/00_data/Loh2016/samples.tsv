@@ -1,0 +1,34 @@
+sample	population	day	condition	replicate	our_group	role	notes
+APS_1	anterior primitive streak (APS)	1	Activin + CHIR + FGF2 + PIK90, 24 h	1	none	other	
+APS_2	anterior primitive streak (APS)	1	Activin + CHIR + FGF2 + PIK90, 24 h	2	none	other	
+APS_3	anterior primitive streak (APS)	1	Activin + CHIR + FGF2 + PIK90, 24 h	3	none	other	
+D2LtM_1	day-2 lateral mesoderm (D2LtM)	2	MPS -> A8301 + BMP4 + C59, 24 h	1	LPM	match	HAND1+ FOXF1+ (98-100% of cells by scRNA-seq), CDX2 lo/-; Yamada 2021 LPM uses this protocol
+D2LtM_2	day-2 lateral mesoderm (D2LtM)	2	MPS -> A8301 + BMP4 + C59, 24 h	2	LPM	match	HAND1+ FOXF1+ (98-100% of cells by scRNA-seq), CDX2 lo/-; Yamada 2021 LPM uses this protocol
+D3EarlySmt_1	day-3 early somite	3		1	none	other	
+D3EarlySmt_2	day-3 early somite	3		2	none	other	
+D3GARPpCrdcM_1	day-3 GARP+ cardiac mesoderm (D3GARPpCrdcM)	3	D2 lateral mesoderm -> BMP4 + C59 + FGF2 (TGFb inhibited), 24 h; GARP+ population	1	CV	match	NKX2-5+ cardiac mesoderm (>80% NKX2.5-GFP+ by day 3); CAVEAT: day 3 vs our day-4 CV, GARP+ selected, no endothelial component described
+D3GARPpCrdcM_2	day-3 GARP+ cardiac mesoderm (D3GARPpCrdcM)	3	D2 lateral mesoderm -> BMP4 + C59 + FGF2 (TGFb inhibited), 24 h; GARP+ population	2	CV	match	NKX2-5+ cardiac mesoderm (>80% NKX2.5-GFP+ by day 3); CAVEAT: day 3 vs our day-4 CV, GARP+ selected, no endothelial component described
+D5CentralDrmmtm	day-5 central dermomyotome	5		1	none	other	
+D6PDGFRApSclrtm_1	day-6 PDGFRA+ sclerotome	6		1	none	other	
+DLL1nD2nonPXM_1	day-2 DLL1- non-paraxial mesoderm	2	paraxial mesoderm culture, DLL1- fraction	1	none	other	
+DLL1nD2nonPXM_2	day-2 DLL1- non-paraxial mesoderm	2	paraxial mesoderm culture, DLL1- fraction	2	none	other	
+DLL1pPXM_2	day-2 DLL1+ paraxial mesoderm	2	APS -> A8301 + CHIR + LDN193189 + FGF2; DLL1+ population	2	none	other	
+DLL1pPXM_3	day-2 DLL1+ paraxial mesoderm	2	APS -> A8301 + CHIR + LDN193189 + FGF2; DLL1+ population	3	none	other	
+DLLpPXM_1	day-2 DLL1+ paraxial mesoderm	2	APS -> A8301 + CHIR + LDN193189 + FGF2; DLL1+ population	1	none	other	column named 'DLLpPXM_1' in source, presumably replicate 1 of DLL1pPXM
+Drmmtm_1	dermomyotome	NA	early somite + WNT (days 3-5)	1	none	other	day not in column name (paper: days 3-5)
+Drmmtm_2	dermomyotome	NA	early somite + WNT (days 3-5)	2	none	other	day not in column name (paper: days 3-5)
+Drmmtm_3	dermomyotome	NA	early somite + WNT (days 3-5)	3	none	other	day not in column name (paper: days 3-5)
+H7hESC_1	H7 hESC	0	undifferentiated H7 hESC (mTeSR1)	1	hPSC	reference	
+H7hESC_2	H7 hESC	0	undifferentiated H7 hESC (mTeSR1)	2	hPSC	reference	
+H7hESC_3	H7 hESC	0	undifferentiated H7 hESC (mTeSR1)	3	hPSC	reference	
+H7Trzl	H7Trzl (unannotated)	NA	unknown	1	none	other	not described in GEO or the paper; name suggests an H7 sample (possibly TRIzol extraction) but it is not annotated as undifferentiated, so not used as reference
+MPS_1	mid primitive streak (MPS)	1	Activin + BMP4 + CHIR + FGF2 + PIK90, 24 h (precursor of lateral mesoderm)	1	none	other	
+MPS_2	mid primitive streak (MPS)	1	Activin + BMP4 + CHIR + FGF2 + PIK90, 24 h (precursor of lateral mesoderm)	2	none	other	
+MPS_3	mid primitive streak (MPS)	1	Activin + BMP4 + CHIR + FGF2 + PIK90, 24 h (precursor of lateral mesoderm)	3	none	other	
+MPS_4	mid primitive streak (MPS)	1	Activin + BMP4 + CHIR + FGF2 + PIK90, 24 h (precursor of lateral mesoderm)	4	none	other	
+Sclrtm_1	sclerotome	NA	early somite + HH	1	none	other	day not in column name
+Sclrtm_2	sclerotome	NA	early somite + HH	2	none	other	day not in column name
+Smt_1	somite / somitomere (Smt)	NA		1	none	other	day not in column name and not resolved from GEO (ATAC set has D2.25 somitomeres and D3 early somites)
+Smt_2	somite / somitomere (Smt)	NA		2	none	other	day not in column name and not resolved from GEO (ATAC set has D2.25 somitomeres and D3 early somites)
+Smt_3	somite / somitomere (Smt)	NA		3	none	other	day not in column name and not resolved from GEO (ATAC set has D2.25 somitomeres and D3 early somites)
+Smt_4	somite / somitomere (Smt)	NA		4	none	other	day not in column name and not resolved from GEO (ATAC set has D2.25 somitomeres and D3 early somites)
